@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:35",
+  "updatedAt": "2026-12-26 21:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 57171,
+  "totalUsed": 57207,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7101,
+      "used": 7137,
       "remaining": 0,
-      "over": 2601,
-      "overFee": 173.4,
+      "over": 2637,
+      "overFee": 175.8,
       "status": "over"
     },
     {
