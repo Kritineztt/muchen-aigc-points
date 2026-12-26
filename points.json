@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 19:40",
+  "updatedAt": "2026-12-26 19:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 19,
   "activeTeams": 19,
-  "totalUsed": 50101,
+  "totalUsed": 50372,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7085,
+      "used": 7097,
       "remaining": 0,
-      "over": 2585,
-      "overFee": 172.33,
+      "over": 2597,
+      "overFee": 173.13,
       "status": "over"
     },
     {
@@ -111,6 +111,19 @@
       "status": "normal"
     },
     {
+      "team": "1234队",
+      "leader": "任玉婷",
+      "display": "1234队（任玉婷）",
+      "projects": [
+        "1234队-任玉婷"
+      ],
+      "used": 2507,
+      "remaining": 1993,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重在参与队",
       "leader": "谢阳、李爽、李希",
       "display": "重在参与队（谢阳、李爽、李希）",
@@ -119,19 +132,6 @@
       ],
       "used": 2426,
       "remaining": 2074,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "1234队",
-      "leader": "任玉婷",
-      "display": "1234队（任玉婷）",
-      "projects": [
-        "1234队-任玉婷"
-      ],
-      "used": 2248,
-      "remaining": 2252,
       "over": 0,
       "overFee": 0,
       "status": "normal"
