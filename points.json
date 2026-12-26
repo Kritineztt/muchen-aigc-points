@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 20:30",
+  "updatedAt": "2026-12-26 20:35",
   "quota": 4500,
   "warnThreshold": 3500,
-  "totalTeams": 19,
-  "activeTeams": 19,
-  "totalUsed": 50803,
+  "totalTeams": 20,
+  "activeTeams": 20,
+  "totalUsed": 51184,
   "teams": [
     {
       "team": "QwC",
@@ -91,8 +91,8 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3219,
-      "remaining": 1281,
+      "used": 3228,
+      "remaining": 1272,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -104,8 +104,8 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 2795,
-      "remaining": 1705,
+      "used": 2867,
+      "remaining": 1633,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -182,8 +182,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 1284,
-      "remaining": 3216,
+      "used": 1349,
+      "remaining": 3151,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -195,8 +195,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 581,
-      "remaining": 3919,
+      "used": 582,
+      "remaining": 3918,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -223,6 +223,19 @@
       ],
       "used": 249,
       "remaining": 4251,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 234,
+      "remaining": 4266,
       "over": 0,
       "overFee": 0,
       "status": "normal"
