@@ -201,6 +201,7 @@
         <button class="tab active" data-filter="all" onclick="setFilter('all', this)">全部</button>
         <button class="tab" data-filter="normal" onclick="setFilter('normal', this)">🟢 正常</button>
         <button class="tab" data-filter="warn_over" onclick="setFilter('warn_over', this)">🟡/🔴 预警与超额</button>
+        <button class="tab" data-filter="idle" onclick="setFilter('idle', this)">⚪ 暂未消耗</button>
       </div>
     </div>
 
@@ -232,6 +233,7 @@
       const filtered = DATA.teams.filter(t => {
         if (currentFilter === 'normal' && t.status !== 'normal') return false;
         if (currentFilter === 'warn_over' && t.status !== 'warn' && t.status !== 'over') return false;
+        if (currentFilter === 'idle' && t.status !== 'idle') return false;
         if (q) {
           const hay = (t.team + ' ' + t.leader + ' ' + (t.projects || []).join(' ')).toLowerCase();
           return hay.includes(q);
@@ -280,7 +282,7 @@
         const res = await fetch('./points.json?t=' + Date.now(), { cache: 'no-store' });
         DATA = await res.json();
         document.getElementById('updatedAt').textContent = '最近同步时间：' + DATA.updatedAt + '（每 5 分钟自动刷新）';
-        document.getElementById('statTeams').textContent = `${DATA.activeTeams} 支`;
+        document.getElementById('statTeams').textContent = `${DATA.totalTeams} 支`;
         render();
       } catch (e) {
         document.getElementById('updatedAt').textContent = '数据加载失败，请稍后刷新重试';
