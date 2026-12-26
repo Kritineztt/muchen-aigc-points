@@ -1,0 +1,401 @@
+{
+  "updatedAt": "2026-12-26 19:05",
+  "quota": 4500,
+  "warnThreshold": 3500,
+  "totalTeams": 32,
+  "activeTeams": 19,
+  "totalUsed": 48306,
+  "teams": [
+    {
+      "team": "QwC",
+      "leader": "柴文桥",
+      "display": "QwC（柴文桥）",
+      "projects": [
+        "QwC-柴文桥"
+      ],
+      "used": 7056,
+      "remaining": 0,
+      "over": 2556,
+      "overFee": 170.4,
+      "status": "over"
+    },
+    {
+      "team": "messier",
+      "leader": "牟俊州",
+      "display": "messier（牟俊州）",
+      "projects": [
+        "messier-牟俊州"
+      ],
+      "used": 6372,
+      "remaining": 0,
+      "over": 1872,
+      "overFee": 124.8,
+      "status": "over"
+    },
+    {
+      "team": "你真不错",
+      "leader": "李振",
+      "display": "你真不错（李振）",
+      "projects": [
+        "你真不错-李振"
+      ],
+      "used": 6212,
+      "remaining": 0,
+      "over": 1712,
+      "overFee": 114.13,
+      "status": "over"
+    },
+    {
+      "team": "大冰的小屋",
+      "leader": "王子若",
+      "display": "大冰的小屋（王子若）",
+      "projects": [
+        "大冰的小屋-王子若"
+      ],
+      "used": 4404,
+      "remaining": 96,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
+      "team": "五谷丰登",
+      "leader": "吴金蔚、谷静怡",
+      "display": "五谷丰登（吴金蔚、谷静怡）",
+      "projects": [
+        "五谷丰登-谷静怡"
+      ],
+      "used": 3616,
+      "remaining": 884,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
+      "team": "啊啊啊487太绅士了",
+      "leader": "翟浩余",
+      "display": "啊啊啊487太绅士了（翟浩余）",
+      "projects": [
+        "啊啊啊487太绅士了-翟浩余"
+      ],
+      "used": 3370,
+      "remaining": 1130,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "星河",
+      "leader": "杨忠权",
+      "display": "星河（杨忠权）",
+      "projects": [
+        "星河-杨忠权-万物皆有回应"
+      ],
+      "used": 2550,
+      "remaining": 1950,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "重在参与队",
+      "leader": "谢阳、李爽、李希",
+      "display": "重在参与队（谢阳、李爽、李希）",
+      "projects": [
+        "重在参与队-谢阳"
+      ],
+      "used": 2426,
+      "remaining": 2074,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 2290,
+      "remaining": 2210,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "1234队",
+      "leader": "任玉婷",
+      "display": "1234队（任玉婷）",
+      "projects": [
+        "1234队-任玉婷"
+      ],
+      "used": 2176,
+      "remaining": 2324,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "Gpt说的都队",
+      "leader": "李靖邦",
+      "display": "Gpt说的都队（李靖邦）",
+      "projects": [
+        "Gpt说的都队-李靖邦"
+      ],
+      "used": 2139,
+      "remaining": 2361,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 2131,
+      "remaining": 2369,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 1232,
+      "remaining": 3268,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "重庆五星上将",
+      "leader": "肖家兴、向洪佳",
+      "display": "重庆五星上将（肖家兴、向洪佳）",
+      "projects": [
+        "重庆五星上将-肖家兴"
+      ],
+      "used": 900,
+      "remaining": 3600,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "树",
+      "leader": "劳业通",
+      "display": "树（劳业通）",
+      "projects": [
+        "树-劳业通"
+      ],
+      "used": 579,
+      "remaining": 3921,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 522,
+      "remaining": 3978,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 249,
+      "remaining": 4251,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "章鱼对对队",
+      "leader": "张钰婕",
+      "display": "章鱼对对队（张钰婕）",
+      "projects": [
+        "章鱼对对队-张钰婕"
+      ],
+      "used": 55,
+      "remaining": 4445,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "FFF团",
+      "leader": "兰一",
+      "display": "FFF团（兰一）",
+      "projects": [
+        "FFF团-兰一"
+      ],
+      "used": 27,
+      "remaining": 4473,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "Tttk",
+      "leader": "刘箫",
+      "display": "Tttk（刘箫）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "南滨路吹完风",
+      "leader": "华婧",
+      "display": "南滨路吹完风（华婧）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "无无无",
+      "leader": "陈一丹",
+      "display": "无无无（陈一丹）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "春日部防卫队",
+      "leader": "周小洁",
+      "display": "春日部防卫队（周小洁）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "暂定",
+      "leader": "蒋赵俊",
+      "display": "暂定（蒋赵俊）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "有请下一队",
+      "leader": "李佳洁",
+      "display": "有请下一队（李佳洁）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "爬坡上坎",
+      "leader": "李俞东",
+      "display": "爬坡上坎（李俞东）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "这好像不队",
+      "leader": "邓卓",
+      "display": "这好像不队（邓卓）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "重庆森林",
+      "leader": "叶俊炜",
+      "display": "重庆森林（叶俊炜）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "雪糕",
+      "leader": "薛锦山",
+      "display": "雪糕（薛锦山）",
+      "projects": [],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    }
+  ],
+  "unmatched": []
+}
