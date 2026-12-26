@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 22:30",
+  "updatedAt": "2026-12-26 22:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 58522,
+  "totalUsed": 59302,
   "teams": [
     {
       "team": "QwC",
@@ -176,6 +176,19 @@
       "status": "normal"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 1950,
+      "remaining": 2550,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -184,19 +197,6 @@
       ],
       "used": 1692,
       "remaining": 2808,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 1170,
-      "remaining": 3330,
       "over": 0,
       "overFee": 0,
       "status": "normal"
