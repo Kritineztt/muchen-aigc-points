@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 01:20",
+  "updatedAt": "2026-12-27 01:25",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 23,
-  "activeTeams": 20,
-  "totalUsed": 62584,
+  "activeTeams": 21,
+  "totalUsed": 62612,
   "teams": [
     {
       "team": "QwC",
@@ -221,8 +221,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 619,
-      "remaining": 3881,
+      "used": 620,
+      "remaining": 3880,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -267,6 +267,19 @@
       "status": "normal"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 27,
+      "remaining": 4473,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "春日部防卫队",
       "leader": "周小洁",
       "display": "春日部防卫队（周小洁）",
@@ -285,19 +298,6 @@
       "display": "爬坡上坎（李俞东）",
       "projects": [
         "爬坡上坎-李俞东"
-      ],
-      "used": 0,
-      "remaining": 4500,
-      "over": 0,
-      "overFee": 0,
-      "status": "idle"
-    },
-    {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
-      "projects": [
-        "自造组-孙陈洁"
       ],
       "used": 0,
       "remaining": 4500,
