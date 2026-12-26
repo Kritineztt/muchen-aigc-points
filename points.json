@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 19:18",
+  "updatedAt": "2026-12-26 19:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 19,
   "activeTeams": 19,
-  "totalUsed": 48306,
+  "totalUsed": 49947,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7056,
+      "used": 7085,
       "remaining": 0,
-      "over": 2556,
-      "overFee": 170.4,
+      "over": 2585,
+      "overFee": 172.33,
       "status": "over"
     },
     {
@@ -85,6 +85,19 @@
       "status": "normal"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 3037,
+      "remaining": 1463,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -111,27 +124,14 @@
       "status": "normal"
     },
     {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 2290,
-      "remaining": 2210,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 2176,
-      "remaining": 2324,
+      "used": 2248,
+      "remaining": 2252,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -163,6 +163,19 @@
       "status": "normal"
     },
     {
+      "team": "重庆五星上将",
+      "leader": "肖家兴、向洪佳",
+      "display": "重庆五星上将（肖家兴、向洪佳）",
+      "projects": [
+        "重庆五星上将-肖家兴"
+      ],
+      "used": 1692,
+      "remaining": 2808,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "我们做得真队",
       "leader": "李欣蓉等",
       "display": "我们做得真队（李欣蓉等）",
@@ -176,27 +189,14 @@
       "status": "normal"
     },
     {
-      "team": "重庆五星上将",
-      "leader": "肖家兴、向洪佳",
-      "display": "重庆五星上将（肖家兴、向洪佳）",
-      "projects": [
-        "重庆五星上将-肖家兴"
-      ],
-      "used": 900,
-      "remaining": 3600,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
       "projects": [
         "树-劳业通"
       ],
-      "used": 579,
-      "remaining": 3921,
+      "used": 580,
+      "remaining": 3920,
       "over": 0,
       "overFee": 0,
       "status": "normal"
