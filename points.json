@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 22:35",
+  "updatedAt": "2026-12-26 22:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 59302,
+  "totalUsed": 59932,
   "teams": [
     {
       "team": "QwC",
@@ -124,6 +124,19 @@
       "status": "normal"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 2670,
+      "remaining": 1830,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -132,19 +145,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 2448,
-      "remaining": 2052,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -169,8 +169,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 2127,
-      "remaining": 2373,
+      "used": 2205,
+      "remaining": 2295,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -208,8 +208,8 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 768,
-      "remaining": 3732,
+      "used": 1098,
+      "remaining": 3402,
       "over": 0,
       "overFee": 0,
       "status": "normal"
