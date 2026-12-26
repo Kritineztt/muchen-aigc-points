@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 20:55",
+  "updatedAt": "2026-12-26 21:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 20,
   "activeTeams": 20,
-  "totalUsed": 52282,
+  "totalUsed": 52785,
   "teams": [
     {
       "team": "QwC",
@@ -91,8 +91,21 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3271,
-      "remaining": 1229,
+      "used": 3335,
+      "remaining": 1165,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "Gpt说的都队",
+      "leader": "李靖邦",
+      "display": "Gpt说的都队（李靖邦）",
+      "projects": [
+        "Gpt说的都队-李靖邦"
+      ],
+      "used": 3030,
+      "remaining": 1470,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -106,19 +119,6 @@
       ],
       "used": 2982,
       "remaining": 1518,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "Gpt说的都队",
-      "leader": "李靖邦",
-      "display": "Gpt说的都队（李靖邦）",
-      "projects": [
-        "Gpt说的都队-李靖邦"
-      ],
-      "used": 2861,
-      "remaining": 1639,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -208,8 +208,21 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 522,
-      "remaining": 3978,
+      "used": 558,
+      "remaining": 3942,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 468,
+      "remaining": 4032,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -223,19 +236,6 @@
       ],
       "used": 249,
       "remaining": 4251,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 234,
-      "remaining": 4266,
       "over": 0,
       "overFee": 0,
       "status": "normal"
