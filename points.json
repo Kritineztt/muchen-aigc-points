@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 00:25",
+  "updatedAt": "2026-12-27 00:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 62283,
+  "totalUsed": 62456,
   "teams": [
     {
       "team": "QwC",
@@ -150,6 +150,19 @@
       "status": "normal"
     },
     {
+      "team": "重在参与队",
+      "leader": "谢阳、李爽、李希",
+      "display": "重在参与队（谢阳、李爽、李希）",
+      "projects": [
+        "重在参与队-谢阳"
+      ],
+      "used": 2714,
+      "remaining": 1786,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -158,19 +171,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "重在参与队",
-      "leader": "谢阳、李爽、李希",
-      "display": "重在参与队（谢阳、李爽、李希）",
-      "projects": [
-        "重在参与队-谢阳"
-      ],
-      "used": 2541,
-      "remaining": 1959,
       "over": 0,
       "overFee": 0,
       "status": "normal"
