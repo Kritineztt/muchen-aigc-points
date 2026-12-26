@@ -182,7 +182,7 @@
 
     <div class="stats">
       <div class="stat-card">
-        <div class="stat-label">已开跑 / 总参赛队</div>
+        <div class="stat-label">已建项目队伍</div>
         <div class="stat-val" id="statTeams">-</div>
       </div>
       <div class="stat-card">
@@ -191,17 +191,16 @@
       </div>
       <div class="stat-card">
         <div class="stat-label">更新频率</div>
-        <div class="stat-val" style="color:var(--blue);">每 10 分钟</div>
+        <div class="stat-val" style="color:var(--blue);">每 5 分钟</div>
       </div>
     </div>
 
     <div class="controls">
       <input class="search-input" id="searchInput" type="search" placeholder="🔍 输入队名或队长姓名快速查询..." oninput="render()" />
       <div class="tabs" id="filterTabs">
-        <button class="tab active" data-filter="all" onclick="setFilter('all', this)">全部 (32)</button>
-        <button class="tab" data-filter="active" onclick="setFilter('active', this)">已消耗</button>
-        <button class="tab" data-filter="warn_over" onclick="setFilter('warn_over', this)">预警/超额</button>
-        <button class="tab" data-filter="idle" onclick="setFilter('idle', this)">未开始</button>
+        <button class="tab active" data-filter="all" onclick="setFilter('all', this)">全部</button>
+        <button class="tab" data-filter="normal" onclick="setFilter('normal', this)">🟢 正常</button>
+        <button class="tab" data-filter="warn_over" onclick="setFilter('warn_over', this)">🟡/🔴 预警与超额</button>
       </div>
     </div>
 
@@ -231,9 +230,8 @@
       if (!DATA) return;
       const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
       const filtered = DATA.teams.filter(t => {
-        if (currentFilter === 'active' && t.used === 0) return false;
+        if (currentFilter === 'normal' && t.status !== 'normal') return false;
         if (currentFilter === 'warn_over' && t.status !== 'warn' && t.status !== 'over') return false;
-        if (currentFilter === 'idle' && t.used > 0) return false;
         if (q) {
           const hay = (t.team + ' ' + t.leader + ' ' + (t.projects || []).join(' ')).toLowerCase();
           return hay.includes(q);
@@ -281,8 +279,8 @@
       try {
         const res = await fetch('./points.json?t=' + Date.now(), { cache: 'no-store' });
         DATA = await res.json();
-        document.getElementById('updatedAt').textContent = '最近同步时间：' + DATA.updatedAt + '（每 10 分钟自动刷新）';
-        document.getElementById('statTeams').textContent = `${DATA.activeTeams} / ${DATA.totalTeams}`;
+        document.getElementById('updatedAt').textContent = '最近同步时间：' + DATA.updatedAt + '（每 5 分钟自动刷新）';
+        document.getElementById('statTeams').textContent = `${DATA.activeTeams} 支`;
         render();
       } catch (e) {
         document.getElementById('updatedAt').textContent = '数据加载失败，请稍后刷新重试';
