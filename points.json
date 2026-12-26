@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 01:40",
+  "updatedAt": "2026-12-27 01:45",
   "quota": 4500,
   "warnThreshold": 3500,
-  "totalTeams": 23,
+  "totalTeams": 24,
   "activeTeams": 21,
-  "totalUsed": 62646,
+  "totalUsed": 62711,
   "teams": [
     {
       "team": "QwC",
@@ -143,8 +143,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 2812,
-      "remaining": 1688,
+      "used": 2877,
+      "remaining": 1623,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -278,6 +278,19 @@
       "over": 0,
       "overFee": 0,
       "status": "normal"
+    },
+    {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [
+        "try1try-张钰菁"
+      ],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
     },
     {
       "team": "春日部防卫队",
