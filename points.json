@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:30",
+  "updatedAt": "2026-12-26 21:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 56205,
+  "totalUsed": 57171,
   "teams": [
     {
       "team": "QwC",
@@ -17,6 +17,19 @@
       "remaining": 0,
       "over": 2601,
       "overFee": 173.4,
+      "status": "over"
+    },
+    {
+      "team": "Gpt说的都队",
+      "leader": "李靖邦",
+      "display": "Gpt说的都队（李靖邦）",
+      "projects": [
+        "Gpt说的都队-李靖邦"
+      ],
+      "used": 6414,
+      "remaining": 0,
+      "over": 1914,
+      "overFee": 127.6,
       "status": "over"
     },
     {
@@ -43,19 +56,6 @@
       "remaining": 0,
       "over": 1712,
       "overFee": 114.13,
-      "status": "over"
-    },
-    {
-      "team": "Gpt说的都队",
-      "leader": "李靖邦",
-      "display": "Gpt说的都队（李靖邦）",
-      "projects": [
-        "Gpt说的都队-李靖邦"
-      ],
-      "used": 5658,
-      "remaining": 0,
-      "over": 1158,
-      "overFee": 77.2,
       "status": "over"
     },
     {
@@ -202,6 +202,19 @@
       "status": "normal"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 768,
+      "remaining": 3732,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
@@ -210,19 +223,6 @@
       ],
       "used": 618,
       "remaining": 3882,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 558,
-      "remaining": 3942,
       "over": 0,
       "overFee": 0,
       "status": "normal"
