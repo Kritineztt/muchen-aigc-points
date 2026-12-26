@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:10",
+  "updatedAt": "2026-12-26 21:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 20,
   "activeTeams": 20,
-  "totalUsed": 53110,
+  "totalUsed": 53836,
   "teams": [
     {
       "team": "QwC",
@@ -59,6 +59,19 @@
       "status": "warn"
     },
     {
+      "team": "Gpt说的都队",
+      "leader": "李靖邦",
+      "display": "Gpt说的都队（李靖邦）",
+      "projects": [
+        "Gpt说的都队-李靖邦"
+      ],
+      "used": 3750,
+      "remaining": 750,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -91,21 +104,8 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3335,
-      "remaining": 1165,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "Gpt说的都队",
-      "leader": "李靖邦",
-      "display": "Gpt说的都队（李靖邦）",
-      "projects": [
-        "Gpt说的都队-李靖邦"
-      ],
-      "used": 3030,
-      "remaining": 1470,
+      "used": 3341,
+      "remaining": 1159,
       "over": 0,
       "overFee": 0,
       "status": "normal"
