@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:40",
+  "updatedAt": "2026-12-26 21:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 57207,
+  "totalUsed": 57497,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7137,
+      "used": 7209,
       "remaining": 0,
-      "over": 2637,
-      "overFee": 175.8,
+      "over": 2709,
+      "overFee": 180.6,
       "status": "over"
     },
     {
@@ -156,8 +156,21 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 2131,
-      "remaining": 2369,
+      "used": 2258,
+      "remaining": 2242,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 1728,
+      "remaining": 2772,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -171,19 +184,6 @@
       ],
       "used": 1692,
       "remaining": 2808,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 1637,
-      "remaining": 2863,
       "over": 0,
       "overFee": 0,
       "status": "normal"
