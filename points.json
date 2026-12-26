@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 02:30",
+  "updatedAt": "2026-12-27 02:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 62999,
+  "totalUsed": 63143,
   "teams": [
     {
       "team": "QwC",
@@ -234,8 +234,8 @@
       "projects": [
         "try1try-张钰菁"
       ],
-      "used": 288,
-      "remaining": 4212,
+      "used": 432,
+      "remaining": 4068,
       "over": 0,
       "overFee": 0,
       "status": "normal"
