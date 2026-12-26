@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:05",
+  "updatedAt": "2026-12-26 21:10",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 20,
   "activeTeams": 20,
-  "totalUsed": 52876,
+  "totalUsed": 53110,
   "teams": [
     {
       "team": "QwC",
@@ -189,6 +189,19 @@
       "status": "normal"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 702,
+      "remaining": 3798,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
@@ -210,19 +223,6 @@
       ],
       "used": 558,
       "remaining": 3942,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 468,
-      "remaining": 4032,
       "over": 0,
       "overFee": 0,
       "status": "normal"
