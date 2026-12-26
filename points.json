@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:15",
+  "updatedAt": "2026-12-26 21:17",
   "quota": 4500,
   "warnThreshold": 3500,
-  "totalTeams": 20,
+  "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 53836,
+  "totalUsed": 54421,
   "teams": [
     {
       "team": "QwC",
@@ -65,8 +65,8 @@
       "projects": [
         "Gpt说的都队-李靖邦"
       ],
-      "used": 3750,
-      "remaining": 750,
+      "used": 4218,
+      "remaining": 282,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -85,6 +85,19 @@
       "status": "warn"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 3458,
+      "remaining": 1042,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -93,19 +106,6 @@
       ],
       "used": 3370,
       "remaining": 1130,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 3341,
-      "remaining": 1159,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -265,6 +265,32 @@
       "over": 0,
       "overFee": 0,
       "status": "normal"
+    },
+    {
+      "team": "春日部防卫队",
+      "leader": "周小洁",
+      "display": "春日部防卫队（周小洁）",
+      "projects": [
+        "春日部防卫队-周小洁"
+      ],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "爬坡上坎",
+      "leader": "李俞东",
+      "display": "爬坡上坎（李俞东）",
+      "projects": [
+        "爬坡上坎-李俞东"
+      ],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
     }
   ],
   "unmatched": []
