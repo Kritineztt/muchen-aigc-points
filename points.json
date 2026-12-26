@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 20:10",
+  "updatedAt": "2026-12-26 20:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 19,
   "activeTeams": 19,
-  "totalUsed": 50437,
+  "totalUsed": 50530,
   "teams": [
     {
       "team": "QwC",
@@ -91,8 +91,21 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3198,
-      "remaining": 1302,
+      "used": 3219,
+      "remaining": 1281,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "1234队",
+      "leader": "任玉婷",
+      "display": "1234队（任玉婷）",
+      "projects": [
+        "1234队-任玉婷"
+      ],
+      "used": 2579,
+      "remaining": 1921,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -106,19 +119,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "1234队",
-      "leader": "任玉婷",
-      "display": "1234队（任玉婷）",
-      "projects": [
-        "1234队-任玉婷"
-      ],
-      "used": 2507,
-      "remaining": 1993,
       "over": 0,
       "overFee": 0,
       "status": "normal"
