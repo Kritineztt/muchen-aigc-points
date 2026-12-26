@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 23:35",
+  "updatedAt": "2026-12-26 23:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 61102,
+  "totalUsed": 61204,
   "teams": [
     {
       "team": "QwC",
@@ -26,10 +26,10 @@
       "projects": [
         "Gpt说的都队-李靖邦"
       ],
-      "used": 6894,
+      "used": 6895,
       "remaining": 0,
-      "over": 2394,
-      "overFee": 159.6,
+      "over": 2395,
+      "overFee": 159.67,
       "status": "over"
     },
     {
@@ -150,6 +150,19 @@
       "status": "normal"
     },
     {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 2501,
+      "remaining": 1999,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重在参与队",
       "leader": "谢阳、李爽、李希",
       "display": "重在参与队（谢阳、李爽、李希）",
@@ -158,19 +171,6 @@
       ],
       "used": 2426,
       "remaining": 2074,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 2418,
-      "remaining": 2082,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -208,8 +208,8 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 1098,
-      "remaining": 3402,
+      "used": 1116,
+      "remaining": 3384,
       "over": 0,
       "overFee": 0,
       "status": "normal"
