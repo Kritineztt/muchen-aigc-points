@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 20:15",
+  "updatedAt": "2026-12-26 20:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 19,
   "activeTeams": 19,
-  "totalUsed": 50530,
+  "totalUsed": 50678,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7097,
+      "used": 7101,
       "remaining": 0,
-      "over": 2597,
-      "overFee": 173.13,
+      "over": 2601,
+      "overFee": 173.4,
       "status": "over"
     },
     {
@@ -104,8 +104,8 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 2579,
-      "remaining": 1921,
+      "used": 2723,
+      "remaining": 1777,
       "over": 0,
       "overFee": 0,
       "status": "normal"
