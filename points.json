@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 23:45",
+  "updatedAt": "2026-12-26 23:50",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 61218,
+  "totalUsed": 61801,
   "teams": [
     {
       "team": "QwC",
@@ -137,6 +137,19 @@
       "status": "normal"
     },
     {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 2579,
+      "remaining": 1921,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -145,19 +158,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 2501,
-      "remaining": 1999,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -208,8 +208,8 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 1116,
-      "remaining": 3384,
+      "used": 1620,
+      "remaining": 2880,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -221,8 +221,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 618,
-      "remaining": 3882,
+      "used": 619,
+      "remaining": 3881,
       "over": 0,
       "overFee": 0,
       "status": "normal"
