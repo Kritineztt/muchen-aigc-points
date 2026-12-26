@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 01:25",
+  "updatedAt": "2026-12-27 01:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 23,
   "activeTeams": 21,
-  "totalUsed": 62612,
+  "totalUsed": 62640,
   "teams": [
     {
       "team": "QwC",
@@ -143,8 +143,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 2787,
-      "remaining": 1713,
+      "used": 2806,
+      "remaining": 1694,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -254,24 +254,24 @@
       "status": "normal"
     },
     {
-      "team": "FFF团",
-      "leader": "兰一",
-      "display": "FFF团（兰一）",
-      "projects": [
-        "FFF团-兰一"
-      ],
-      "used": 27,
-      "remaining": 4473,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "自造组",
       "leader": "孙陈洁、姬博文",
       "display": "自造组（孙陈洁、姬博文）",
       "projects": [
         "自造组-孙陈洁"
+      ],
+      "used": 36,
+      "remaining": 4464,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "FFF团",
+      "leader": "兰一",
+      "display": "FFF团（兰一）",
+      "projects": [
+        "FFF团-兰一"
       ],
       "used": 27,
       "remaining": 4473,
