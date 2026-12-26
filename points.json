@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:25",
+  "updatedAt": "2026-12-26 21:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 55179,
+  "totalUsed": 56205,
   "teams": [
     {
       "team": "QwC",
@@ -52,10 +52,10 @@
       "projects": [
         "Gpt说的都队-李靖邦"
       ],
-      "used": 4866,
+      "used": 5658,
       "remaining": 0,
-      "over": 366,
-      "overFee": 24.4,
+      "over": 1158,
+      "overFee": 77.2,
       "status": "over"
     },
     {
@@ -195,8 +195,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 702,
-      "remaining": 3798,
+      "used": 936,
+      "remaining": 3564,
       "over": 0,
       "overFee": 0,
       "status": "normal"
