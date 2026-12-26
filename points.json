@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:20",
+  "updatedAt": "2026-12-26 21:25",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 54453,
+  "totalUsed": 55179,
   "teams": [
     {
       "team": "QwC",
@@ -46,6 +46,19 @@
       "status": "over"
     },
     {
+      "team": "Gpt说的都队",
+      "leader": "李靖邦",
+      "display": "Gpt说的都队（李靖邦）",
+      "projects": [
+        "Gpt说的都队-李靖邦"
+      ],
+      "used": 4866,
+      "remaining": 0,
+      "over": 366,
+      "overFee": 24.4,
+      "status": "over"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -54,19 +67,6 @@
       ],
       "used": 4404,
       "remaining": 96,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "Gpt说的都队",
-      "leader": "李靖邦",
-      "display": "Gpt说的都队（李靖邦）",
-      "projects": [
-        "Gpt说的都队-李靖邦"
-      ],
-      "used": 4218,
-      "remaining": 282,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -117,8 +117,8 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 2982,
-      "remaining": 1518,
+      "used": 3045,
+      "remaining": 1455,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -182,8 +182,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 1622,
-      "remaining": 2878,
+      "used": 1637,
+      "remaining": 2863,
       "over": 0,
       "overFee": 0,
       "status": "normal"
