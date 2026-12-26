@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27 01:15",
+  "updatedAt": "2026-12-27 01:20",
   "quota": 4500,
   "warnThreshold": 3500,
-  "totalTeams": 22,
+  "totalTeams": 23,
   "activeTeams": 20,
   "totalUsed": 62584,
   "teams": [
@@ -285,6 +285,19 @@
       "display": "爬坡上坎（李俞东）",
       "projects": [
         "爬坡上坎-李俞东"
+      ],
+      "used": 0,
+      "remaining": 4500,
+      "over": 0,
+      "overFee": 0,
+      "status": "idle"
+    },
+    {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
       ],
       "used": 0,
       "remaining": 4500,
