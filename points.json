@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 21:50",
+  "updatedAt": "2026-12-26 21:55",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 57588,
+  "totalUsed": 57887,
   "teams": [
     {
       "team": "QwC",
@@ -169,8 +169,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 1819,
-      "remaining": 2681,
+      "used": 1884,
+      "remaining": 2616,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -195,8 +195,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 936,
-      "remaining": 3564,
+      "used": 1170,
+      "remaining": 3330,
       "over": 0,
       "overFee": 0,
       "status": "normal"
