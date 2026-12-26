@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 00:50",
+  "updatedAt": "2026-12-27 00:55",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 62456,
+  "totalUsed": 62519,
   "teams": [
     {
       "team": "QwC",
@@ -130,8 +130,8 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 2965,
-      "remaining": 1535,
+      "used": 3028,
+      "remaining": 1472,
       "over": 0,
       "overFee": 0,
       "status": "normal"
