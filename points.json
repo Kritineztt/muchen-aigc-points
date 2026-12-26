@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 02:25",
+  "updatedAt": "2026-12-27 02:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 62891,
+  "totalUsed": 62999,
   "teams": [
     {
       "team": "QwC",
@@ -228,6 +228,19 @@
       "status": "normal"
     },
     {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [
+        "try1try-张钰菁"
+      ],
+      "used": 288,
+      "remaining": 4212,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "云云队",
       "leader": "刘桂园",
       "display": "云云队（刘桂园）",
@@ -236,19 +249,6 @@
       ],
       "used": 249,
       "remaining": 4251,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "try1try",
-      "leader": "张钰菁",
-      "display": "try1try（张钰菁）",
-      "projects": [
-        "try1try-张钰菁"
-      ],
-      "used": 180,
-      "remaining": 4320,
       "over": 0,
       "overFee": 0,
       "status": "normal"
