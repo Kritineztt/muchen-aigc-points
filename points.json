@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26 22:10",
+  "updatedAt": "2026-12-26 22:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 22,
   "activeTeams": 20,
-  "totalUsed": 58289,
+  "totalUsed": 58384,
   "teams": [
     {
       "team": "QwC",
@@ -137,6 +137,19 @@
       "status": "normal"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 2448,
+      "remaining": 2052,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重在参与队",
       "leader": "谢阳、李爽、李希",
       "display": "重在参与队（谢阳、李爽、李希）",
@@ -145,19 +158,6 @@
       ],
       "used": 2426,
       "remaining": 2074,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 2353,
-      "remaining": 2147,
       "over": 0,
       "overFee": 0,
       "status": "normal"
