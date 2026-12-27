@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 19:10",
+  "updatedAt": "2026-12-27 19:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 80579,
+  "totalUsed": 81519,
   "teams": [
     {
       "team": "QwC",
@@ -39,10 +39,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 6658,
+      "used": 6983,
       "remaining": 0,
-      "over": 2158,
-      "overFee": 143.87,
+      "over": 2483,
+      "overFee": 165.53,
       "status": "over"
     },
     {
@@ -85,6 +85,19 @@
       "status": "over"
     },
     {
+      "team": "1234队",
+      "leader": "任玉婷",
+      "display": "1234队（任玉婷）",
+      "projects": [
+        "1234队-任玉婷"
+      ],
+      "used": 4446,
+      "remaining": 54,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -93,19 +106,6 @@
       ],
       "used": 4426,
       "remaining": 74,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "1234队",
-      "leader": "任玉婷",
-      "display": "1234队（任玉婷）",
-      "projects": [
-        "1234队-任玉婷"
-      ],
-      "used": 4398,
-      "remaining": 102,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -182,8 +182,21 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 2803,
-      "remaining": 1697,
+      "used": 3019,
+      "remaining": 1481,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 2646,
+      "remaining": 1854,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -210,19 +223,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 2295,
-      "remaining": 2205,
       "over": 0,
       "overFee": 0,
       "status": "normal"
