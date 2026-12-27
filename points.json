@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 03:55",
+  "updatedAt": "2026-12-28 04:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 99059,
+  "totalUsed": 99359,
   "teams": [
     {
       "team": "QwC",
@@ -137,6 +137,19 @@
       "status": "over"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 4495,
+      "remaining": 5,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -145,19 +158,6 @@
       ],
       "used": 4426,
       "remaining": 74,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
-      "projects": [
-        "自造组-孙陈洁"
-      ],
-      "used": 4195,
-      "remaining": 305,
       "over": 0,
       "overFee": 0,
       "status": "warn"
