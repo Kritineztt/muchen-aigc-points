@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 18:35",
+  "updatedAt": "2026-12-27 18:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 79205,
+  "totalUsed": 79415,
   "teams": [
     {
       "team": "QwC",
@@ -33,6 +33,19 @@
       "status": "over"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 6496,
+      "remaining": 0,
+      "over": 1996,
+      "overFee": 133.07,
+      "status": "over"
+    },
+    {
       "team": "messier",
       "leader": "牟俊州",
       "display": "messier（牟俊州）",
@@ -43,19 +56,6 @@
       "remaining": 0,
       "over": 1872,
       "overFee": 124.8,
-      "status": "over"
-    },
-    {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 6369,
-      "remaining": 0,
-      "over": 1869,
-      "overFee": 124.6,
       "status": "over"
     },
     {
@@ -104,8 +104,8 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 4346,
-      "remaining": 154,
+      "used": 4370,
+      "remaining": 130,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -143,8 +143,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 3907,
-      "remaining": 593,
+      "used": 3959,
+      "remaining": 541,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -195,8 +195,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 2562,
-      "remaining": 1938,
+      "used": 2569,
+      "remaining": 1931,
       "over": 0,
       "overFee": 0,
       "status": "normal"
