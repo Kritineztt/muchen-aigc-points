@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 13:45",
+  "updatedAt": "2026-12-27 13:50",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 69935,
+  "totalUsed": 70072,
   "teams": [
     {
       "team": "QwC",
@@ -78,8 +78,8 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 4080,
-      "remaining": 420,
+      "used": 4087,
+      "remaining": 413,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -124,6 +124,19 @@
       "status": "normal"
     },
     {
+      "team": "重在参与队",
+      "leader": "谢阳、李爽、李希",
+      "display": "重在参与队（谢阳、李爽、李希）",
+      "projects": [
+        "重在参与队-谢阳"
+      ],
+      "used": 3134,
+      "remaining": 1366,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
@@ -145,19 +158,6 @@
       ],
       "used": 3028,
       "remaining": 1472,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "重在参与队",
-      "leader": "谢阳、李爽、李希",
-      "display": "重在参与队（谢阳、李爽、李希）",
-      "projects": [
-        "重在参与队-谢阳"
-      ],
-      "used": 3004,
-      "remaining": 1496,
       "over": 0,
       "overFee": 0,
       "status": "normal"
