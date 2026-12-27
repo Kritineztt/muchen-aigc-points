@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 14:15",
+  "updatedAt": "2026-12-27 14:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 70362,
+  "totalUsed": 70703,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7894,
+      "used": 8024,
       "remaining": 0,
-      "over": 3394,
-      "overFee": 226.27,
+      "over": 3524,
+      "overFee": 234.93,
       "status": "over"
     },
     {
@@ -78,8 +78,8 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 4087,
-      "remaining": 413,
+      "used": 4096,
+      "remaining": 404,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -111,6 +111,19 @@
       "status": "warn"
     },
     {
+      "team": "重在参与队",
+      "leader": "谢阳、李爽、李希",
+      "display": "重在参与队（谢阳、李爽、李希）",
+      "projects": [
+        "重在参与队-谢阳"
+      ],
+      "used": 3496,
+      "remaining": 1004,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -119,19 +132,6 @@
       ],
       "used": 3370,
       "remaining": 1130,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "重在参与队",
-      "leader": "谢阳、李爽、李希",
-      "display": "重在参与队（谢阳、李爽、李希）",
-      "projects": [
-        "重在参与队-谢阳"
-      ],
-      "used": 3294,
-      "remaining": 1206,
       "over": 0,
       "overFee": 0,
       "status": "normal"
