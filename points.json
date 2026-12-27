@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 00:45",
+  "updatedAt": "2026-12-28 00:50",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 90964,
+  "totalUsed": 91711,
   "teams": [
     {
       "team": "QwC",
@@ -98,6 +98,19 @@
       "status": "over"
     },
     {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [
+        "try1try-张钰菁"
+      ],
+      "used": 4735,
+      "remaining": 0,
+      "over": 235,
+      "overFee": 15.67,
+      "status": "over"
+    },
+    {
       "team": "重在参与队",
       "leader": "谢阳、李爽、李希",
       "display": "重在参与队（谢阳、李爽、李希）",
@@ -132,19 +145,6 @@
       ],
       "used": 4426,
       "remaining": 74,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "try1try",
-      "leader": "张钰菁",
-      "display": "try1try（张钰菁）",
-      "projects": [
-        "try1try-张钰菁"
-      ],
-      "used": 4212,
-      "remaining": 288,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -208,8 +208,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 2748,
-      "remaining": 1752,
+      "used": 2892,
+      "remaining": 1608,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -221,8 +221,8 @@
       "projects": [
         "自造组-孙陈洁"
       ],
-      "used": 2635,
-      "remaining": 1865,
+      "used": 2715,
+      "remaining": 1785,
       "over": 0,
       "overFee": 0,
       "status": "normal"
