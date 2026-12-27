@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 20:35",
+  "updatedAt": "2026-12-27 20:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
-  "activeTeams": 23,
-  "totalUsed": 86448,
+  "activeTeams": 24,
+  "totalUsed": 86686,
   "teams": [
     {
       "team": "QwC",
@@ -163,6 +163,19 @@
       "status": "warn"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 3729,
+      "remaining": 771,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -171,19 +184,6 @@
       ],
       "used": 3674,
       "remaining": 826,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 3513,
-      "remaining": 987,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -306,24 +306,24 @@
       "status": "normal"
     },
     {
-      "team": "春日部防卫队",
-      "leader": "周小洁",
-      "display": "春日部防卫队（周小洁）",
-      "projects": [
-        "春日部防卫队-周小洁"
-      ],
-      "used": 0,
-      "remaining": 4500,
-      "over": 0,
-      "overFee": 0,
-      "status": "idle"
-    },
-    {
       "team": "爬坡上坎",
       "leader": "李俞东",
       "display": "爬坡上坎（李俞东）",
       "projects": [
         "爬坡上坎-李俞东"
+      ],
+      "used": 22,
+      "remaining": 4478,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "春日部防卫队",
+      "leader": "周小洁",
+      "display": "春日部防卫队（周小洁）",
+      "projects": [
+        "春日部防卫队-周小洁"
       ],
       "used": 0,
       "remaining": 4500,
