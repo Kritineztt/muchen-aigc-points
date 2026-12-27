@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 21:50",
+  "updatedAt": "2026-12-27 21:55",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 87405,
+  "totalUsed": 87794,
   "teams": [
     {
       "team": "QwC",
@@ -72,6 +72,19 @@
       "status": "over"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 5049,
+      "remaining": 0,
+      "over": 549,
+      "overFee": 36.6,
+      "status": "over"
+    },
+    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
@@ -82,19 +95,6 @@
       "remaining": 0,
       "over": 378,
       "overFee": 25.2,
-      "status": "over"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 4824,
-      "remaining": 0,
-      "over": 324,
-      "overFee": 21.6,
       "status": "over"
     },
     {
@@ -169,8 +169,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 3993,
-      "remaining": 507,
+      "used": 4013,
+      "remaining": 487,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -260,8 +260,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 660,
-      "remaining": 3840,
+      "used": 804,
+      "remaining": 3696,
       "over": 0,
       "overFee": 0,
       "status": "normal"
