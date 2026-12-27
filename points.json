@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 01:30",
+  "updatedAt": "2026-12-28 01:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 95060,
+  "totalUsed": 95420,
   "teams": [
     {
       "team": "QwC",
@@ -202,6 +202,19 @@
       "status": "warn"
     },
     {
+      "team": "南滨路吹完风",
+      "leader": "华婧",
+      "display": "南滨路吹完风（华婧）",
+      "projects": [
+        "南滨路"
+      ],
+      "used": 3612,
+      "remaining": 888,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -223,19 +236,6 @@
       ],
       "used": 3370,
       "remaining": 1130,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "南滨路吹完风",
-      "leader": "华婧",
-      "display": "南滨路吹完风（华婧）",
-      "projects": [
-        "南滨路"
-      ],
-      "used": 3252,
-      "remaining": 1248,
       "over": 0,
       "overFee": 0,
       "status": "normal"
