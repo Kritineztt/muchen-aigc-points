@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 20:05",
+  "updatedAt": "2026-12-27 20:10",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 84691,
+  "totalUsed": 86331,
   "teams": [
     {
       "team": "QwC",
@@ -85,6 +85,19 @@
       "status": "over"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 4779,
+      "remaining": 0,
+      "over": 279,
+      "overFee": 18.6,
+      "status": "over"
+    },
+    {
       "team": "重在参与队",
       "leader": "谢阳、李爽、李希",
       "display": "重在参与队（谢阳、李爽、李希）",
@@ -119,19 +132,6 @@
       ],
       "used": 4212,
       "remaining": 288,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 4140,
-      "remaining": 360,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -176,6 +176,19 @@
       "status": "warn"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 3513,
+      "remaining": 987,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -184,19 +197,6 @@
       ],
       "used": 3370,
       "remaining": 1130,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 3297,
-      "remaining": 1203,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -234,8 +234,8 @@
       "projects": [
         "重庆五星上将-肖家兴"
       ],
-      "used": 1692,
-      "remaining": 2808,
+      "used": 2405,
+      "remaining": 2095,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -247,8 +247,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 934,
-      "remaining": 3566,
+      "used": 1006,
+      "remaining": 3494,
       "over": 0,
       "overFee": 0,
       "status": "normal"
