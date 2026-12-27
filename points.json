@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 13:05",
+  "updatedAt": "2026-12-27 13:10",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 68150,
+  "totalUsed": 69108,
   "teams": [
     {
       "team": "QwC",
@@ -26,10 +26,10 @@
       "projects": [
         "Gpt说的都队-李靖邦"
       ],
-      "used": 7086,
+      "used": 7094,
       "remaining": 0,
-      "over": 2586,
-      "overFee": 172.4,
+      "over": 2594,
+      "overFee": 172.93,
       "status": "over"
     },
     {
@@ -72,6 +72,19 @@
       "status": "warn"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 3824,
+      "remaining": 676,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -85,27 +98,14 @@
       "status": "warn"
     },
     {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 3672,
-      "remaining": 828,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "我们做得真队",
       "leader": "李欣蓉等",
       "display": "我们做得真队（李欣蓉等）",
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 3563,
-      "remaining": 937,
+      "used": 3641,
+      "remaining": 859,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -145,6 +145,19 @@
       ],
       "used": 3028,
       "remaining": 1472,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [
+        "try1try-张钰菁"
+      ],
+      "used": 2736,
+      "remaining": 1764,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -197,19 +210,6 @@
       ],
       "used": 2269,
       "remaining": 2231,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "try1try",
-      "leader": "张钰菁",
-      "display": "try1try（张钰菁）",
-      "projects": [
-        "try1try-张钰菁"
-      ],
-      "used": 2016,
-      "remaining": 2484,
       "over": 0,
       "overFee": 0,
       "status": "normal"
