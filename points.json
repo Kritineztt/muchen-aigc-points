@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 14:50",
+  "updatedAt": "2026-12-27 14:55",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 73346,
+  "totalUsed": 73958,
   "teams": [
     {
       "team": "QwC",
@@ -59,6 +59,19 @@
       "status": "over"
     },
     {
+      "team": "重在参与队",
+      "leader": "谢阳、李爽、李希",
+      "display": "重在参与队（谢阳、李爽、李希）",
+      "projects": [
+        "重在参与队-谢阳"
+      ],
+      "used": 4532,
+      "remaining": 0,
+      "over": 32,
+      "overFee": 2.13,
+      "status": "over"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -67,19 +80,6 @@
       ],
       "used": 4426,
       "remaining": 74,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "重在参与队",
-      "leader": "谢阳、李爽、李希",
-      "display": "重在参与队（谢阳、李爽、李希）",
-      "projects": [
-        "重在参与队-谢阳"
-      ],
-      "used": 4273,
-      "remaining": 227,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -137,6 +137,19 @@
       "status": "warn"
     },
     {
+      "team": "1234队",
+      "leader": "任玉婷",
+      "display": "1234队（任玉婷）",
+      "projects": [
+        "1234队-任玉婷"
+      ],
+      "used": 3398,
+      "remaining": 1102,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -145,19 +158,6 @@
       ],
       "used": 3370,
       "remaining": 1130,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "1234队",
-      "leader": "任玉婷",
-      "display": "1234队（任玉婷）",
-      "projects": [
-        "1234队-任玉婷"
-      ],
-      "used": 3045,
-      "remaining": 1455,
       "over": 0,
       "overFee": 0,
       "status": "normal"
