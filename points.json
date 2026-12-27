@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 18:55",
+  "updatedAt": "2026-12-27 19:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 80057,
+  "totalUsed": 80480,
   "teams": [
     {
       "team": "QwC",
@@ -39,10 +39,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 6550,
+      "used": 6604,
       "remaining": 0,
-      "over": 2050,
-      "overFee": 136.67,
+      "over": 2104,
+      "overFee": 140.27,
       "status": "over"
     },
     {
@@ -221,8 +221,8 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 1881,
-      "remaining": 2619,
+      "used": 2250,
+      "remaining": 2250,
       "over": 0,
       "overFee": 0,
       "status": "normal"
