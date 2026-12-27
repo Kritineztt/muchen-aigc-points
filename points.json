@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 21:20",
+  "updatedAt": "2026-12-27 21:25",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 87374,
+  "totalUsed": 87391,
   "teams": [
     {
       "team": "QwC",
@@ -169,8 +169,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 3962,
-      "remaining": 538,
+      "used": 3979,
+      "remaining": 521,
       "over": 0,
       "overFee": 0,
       "status": "warn"
