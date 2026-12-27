@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 17:35",
+  "updatedAt": "2026-12-27 17:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 77141,
+  "totalUsed": 77211,
   "teams": [
     {
       "team": "QwC",
@@ -137,6 +137,19 @@
       "status": "warn"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 3734,
+      "remaining": 766,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -145,19 +158,6 @@
       ],
       "used": 3674,
       "remaining": 826,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 3671,
-      "remaining": 829,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -208,8 +208,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 2279,
-      "remaining": 2221,
+      "used": 2286,
+      "remaining": 2214,
       "over": 0,
       "overFee": 0,
       "status": "normal"
