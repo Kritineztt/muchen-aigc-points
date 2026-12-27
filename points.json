@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 11:30",
+  "updatedAt": "2026-12-27 11:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 65411,
+  "totalUsed": 65658,
   "teams": [
     {
       "team": "QwC",
@@ -91,8 +91,8 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3605,
-      "remaining": 895,
+      "used": 3614,
+      "remaining": 886,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -143,8 +143,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 2877,
-      "remaining": 1623,
+      "used": 3007,
+      "remaining": 1493,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -234,8 +234,8 @@
       "projects": [
         "try1try-张钰菁"
       ],
-      "used": 792,
-      "remaining": 3708,
+      "used": 900,
+      "remaining": 3600,
       "over": 0,
       "overFee": 0,
       "status": "normal"
