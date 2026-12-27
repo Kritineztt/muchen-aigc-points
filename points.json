@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 16:10",
+  "updatedAt": "2026-12-27 16:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 74753,
+  "totalUsed": 75146,
   "teams": [
     {
       "team": "QwC",
@@ -65,10 +65,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 4669,
+      "used": 4754,
       "remaining": 0,
-      "over": 169,
-      "overFee": 11.27,
+      "over": 254,
+      "overFee": 16.93,
       "status": "over"
     },
     {
@@ -111,6 +111,19 @@
       "status": "warn"
     },
     {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 3758,
+      "remaining": 742,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -124,30 +137,17 @@
       "status": "warn"
     },
     {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 3641,
-      "remaining": 859,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 3410,
-      "remaining": 1090,
+      "used": 3530,
+      "remaining": 970,
       "over": 0,
       "overFee": 0,
-      "status": "normal"
+      "status": "warn"
     },
     {
       "team": "啊啊啊487太绅士了",
@@ -169,8 +169,8 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 3157,
-      "remaining": 1343,
+      "used": 3228,
+      "remaining": 1272,
       "over": 0,
       "overFee": 0,
       "status": "normal"
