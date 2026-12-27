@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 00:55",
+  "updatedAt": "2026-12-28 01:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 91711,
+  "totalUsed": 92031,
   "teams": [
     {
       "team": "QwC",
@@ -202,6 +202,19 @@
       "status": "normal"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 3035,
+      "remaining": 1465,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
@@ -210,19 +223,6 @@
       ],
       "used": 2892,
       "remaining": 1608,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
-      "projects": [
-        "自造组-孙陈洁"
-      ],
-      "used": 2715,
-      "remaining": 1785,
       "over": 0,
       "overFee": 0,
       "status": "normal"
