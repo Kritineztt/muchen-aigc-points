@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 00:25",
+  "updatedAt": "2026-12-28 00:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 90388,
+  "totalUsed": 90964,
   "teams": [
     {
       "team": "QwC",
@@ -202,6 +202,19 @@
       "status": "normal"
     },
     {
+      "team": "南滨路吹完风",
+      "leader": "华婧",
+      "display": "南滨路吹完风（华婧）",
+      "projects": [
+        "南滨路"
+      ],
+      "used": 2748,
+      "remaining": 1752,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "自造组",
       "leader": "孙陈洁、姬博文",
       "display": "自造组（孙陈洁、姬博文）",
@@ -241,27 +254,14 @@
       "status": "normal"
     },
     {
-      "team": "南滨路吹完风",
-      "leader": "华婧",
-      "display": "南滨路吹完风（华婧）",
-      "projects": [
-        "南滨路"
-      ],
-      "used": 2388,
-      "remaining": 2112,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
       "projects": [
         "树-劳业通"
       ],
-      "used": 1510,
-      "remaining": 2990,
+      "used": 1654,
+      "remaining": 2846,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -273,8 +273,8 @@
       "projects": [
         "爬坡上坎-李俞东"
       ],
-      "used": 384,
-      "remaining": 4116,
+      "used": 456,
+      "remaining": 4044,
       "over": 0,
       "overFee": 0,
       "status": "normal"
