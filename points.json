@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 16:20",
+  "updatedAt": "2026-12-27 16:25",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 75146,
+  "totalUsed": 75390,
   "teams": [
     {
       "team": "QwC",
@@ -65,10 +65,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 4754,
+      "used": 4883,
       "remaining": 0,
-      "over": 254,
-      "overFee": 16.93,
+      "over": 383,
+      "overFee": 25.53,
       "status": "over"
     },
     {
@@ -169,8 +169,8 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 3228,
-      "remaining": 1272,
+      "used": 3235,
+      "remaining": 1265,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -247,8 +247,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 646,
-      "remaining": 3854,
+      "used": 754,
+      "remaining": 3746,
       "over": 0,
       "overFee": 0,
       "status": "normal"
