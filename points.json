@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 03:40",
+  "updatedAt": "2026-12-28 03:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 98651,
+  "totalUsed": 98779,
   "teams": [
     {
       "team": "QwC",
@@ -247,8 +247,8 @@
       "projects": [
         "云云队-刘桂园"
       ],
-      "used": 2835,
-      "remaining": 1665,
+      "used": 2963,
+      "remaining": 1537,
       "over": 0,
       "overFee": 0,
       "status": "normal"
