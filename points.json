@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 03:00",
+  "updatedAt": "2026-12-28 03:05",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 96902,
+  "totalUsed": 97363,
   "teams": [
     {
       "team": "QwC",
@@ -221,11 +221,11 @@
       "projects": [
         "重庆五星上将-肖家兴"
       ],
-      "used": 3405,
-      "remaining": 1095,
+      "used": 3565,
+      "remaining": 935,
       "over": 0,
       "overFee": 0,
-      "status": "normal"
+      "status": "warn"
     },
     {
       "team": "啊啊啊487太绅士了",
@@ -254,6 +254,19 @@
       "status": "normal"
     },
     {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 1830,
+      "remaining": 2670,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
@@ -267,27 +280,14 @@
       "status": "normal"
     },
     {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 1630,
-      "remaining": 2870,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "爬坡上坎",
       "leader": "李俞东",
       "display": "爬坡上坎（李俞东）",
       "projects": [
         "爬坡上坎-李俞东"
       ],
-      "used": 989,
-      "remaining": 3511,
+      "used": 1090,
+      "remaining": 3410,
       "over": 0,
       "overFee": 0,
       "status": "normal"
