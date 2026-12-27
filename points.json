@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 18:25",
+  "updatedAt": "2026-12-27 18:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
-  "activeTeams": 22,
-  "totalUsed": 78836,
+  "activeTeams": 23,
+  "totalUsed": 79205,
   "teams": [
     {
       "team": "QwC",
@@ -46,6 +46,19 @@
       "status": "over"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 6369,
+      "remaining": 0,
+      "over": 1869,
+      "overFee": 124.6,
+      "status": "over"
+    },
+    {
       "team": "你真不错",
       "leader": "李振",
       "display": "你真不错（李振）",
@@ -56,19 +69,6 @@
       "remaining": 0,
       "over": 1712,
       "overFee": 114.13,
-      "status": "over"
-    },
-    {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 6207,
-      "remaining": 0,
-      "over": 1707,
-      "overFee": 113.8,
       "status": "over"
     },
     {
@@ -104,8 +104,8 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 4226,
-      "remaining": 274,
+      "used": 4346,
+      "remaining": 154,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -143,8 +143,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 3901,
-      "remaining": 599,
+      "used": 3907,
+      "remaining": 593,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -189,6 +189,19 @@
       "status": "normal"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 2562,
+      "remaining": 1938,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -197,19 +210,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 2541,
-      "remaining": 1959,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -267,6 +267,19 @@
       "status": "normal"
     },
     {
+      "team": "南滨路吹完风",
+      "leader": "华婧",
+      "display": "南滨路吹完风（华婧）",
+      "projects": [
+        "南滨路"
+      ],
+      "used": 60,
+      "remaining": 4440,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "章鱼对对队",
       "leader": "张钰婕",
       "display": "章鱼对对队（张钰婕）",
@@ -291,19 +304,6 @@
       "over": 0,
       "overFee": 0,
       "status": "normal"
-    },
-    {
-      "team": "南滨路吹完风",
-      "leader": "华婧",
-      "display": "南滨路吹完风（华婧）",
-      "projects": [
-        "南滨路"
-      ],
-      "used": 0,
-      "remaining": 4500,
-      "over": 0,
-      "overFee": 0,
-      "status": "idle"
     },
     {
       "team": "春日部防卫队",
