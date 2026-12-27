@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 19:15",
+  "updatedAt": "2026-12-27 19:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 81519,
+  "totalUsed": 82907,
   "teams": [
     {
       "team": "QwC",
@@ -20,6 +20,19 @@
       "status": "over"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 7351,
+      "remaining": 0,
+      "over": 2851,
+      "overFee": 190.07,
+      "status": "over"
+    },
+    {
       "team": "Gpt说的都队",
       "leader": "李靖邦",
       "display": "Gpt说的都队（李靖邦）",
@@ -30,19 +43,6 @@
       "remaining": 0,
       "over": 2594,
       "overFee": 172.93,
-      "status": "over"
-    },
-    {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 6983,
-      "remaining": 0,
-      "over": 2483,
-      "overFee": 165.53,
       "status": "over"
     },
     {
@@ -72,6 +72,19 @@
       "status": "over"
     },
     {
+      "team": "1234队",
+      "leader": "任玉婷",
+      "display": "1234队（任玉婷）",
+      "projects": [
+        "1234队-任玉婷"
+      ],
+      "used": 4878,
+      "remaining": 0,
+      "over": 378,
+      "overFee": 25.2,
+      "status": "over"
+    },
+    {
       "team": "重在参与队",
       "leader": "谢阳、李爽、李希",
       "display": "重在参与队（谢阳、李爽、李希）",
@@ -83,19 +96,6 @@
       "over": 33,
       "overFee": 2.2,
       "status": "over"
-    },
-    {
-      "team": "1234队",
-      "leader": "任玉婷",
-      "display": "1234队（任玉婷）",
-      "projects": [
-        "1234队-任玉婷"
-      ],
-      "used": 4446,
-      "remaining": 54,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
     },
     {
       "team": "大冰的小屋",
@@ -195,8 +195,8 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 2646,
-      "remaining": 1854,
+      "used": 2934,
+      "remaining": 1566,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -254,6 +254,19 @@
       "status": "normal"
     },
     {
+      "team": "南滨路吹完风",
+      "leader": "华婧",
+      "display": "南滨路吹完风（华婧）",
+      "projects": [
+        "南滨路"
+      ],
+      "used": 360,
+      "remaining": 4140,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "云云队",
       "leader": "刘桂园",
       "display": "云云队（刘桂园）",
@@ -262,19 +275,6 @@
       ],
       "used": 249,
       "remaining": 4251,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "南滨路吹完风",
-      "leader": "华婧",
-      "display": "南滨路吹完风（华婧）",
-      "projects": [
-        "南滨路"
-      ],
-      "used": 60,
-      "remaining": 4440,
       "over": 0,
       "overFee": 0,
       "status": "normal"
