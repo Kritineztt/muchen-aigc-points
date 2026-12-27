@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 19:25",
+  "updatedAt": "2026-12-27 19:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 82907,
+  "totalUsed": 83744,
   "teams": [
     {
       "team": "QwC",
@@ -163,6 +163,19 @@
       "status": "warn"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 3555,
+      "remaining": 945,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -182,21 +195,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 3019,
-      "remaining": 1481,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 2934,
-      "remaining": 1566,
+      "used": 3235,
+      "remaining": 1265,
       "over": 0,
       "overFee": 0,
       "status": "normal"
