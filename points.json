@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 01:20",
+  "updatedAt": "2026-12-28 01:25",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 92948,
+  "totalUsed": 94772,
   "teams": [
     {
       "team": "QwC",
@@ -91,10 +91,10 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 4878,
+      "used": 4954,
       "remaining": 0,
-      "over": 378,
-      "overFee": 25.2,
+      "over": 454,
+      "overFee": 30.27,
       "status": "over"
     },
     {
@@ -150,6 +150,19 @@
       "status": "warn"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 4195,
+      "remaining": 305,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "我们做得真队",
       "leader": "李欣蓉等",
       "display": "我们做得真队（李欣蓉等）",
@@ -189,14 +202,14 @@
       "status": "warn"
     },
     {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
+      "team": "重庆五星上将",
+      "leader": "肖家兴、向洪佳",
+      "display": "重庆五星上将（肖家兴、向洪佳）",
       "projects": [
-        "自造组-孙陈洁"
+        "重庆五星上将-肖家兴"
       ],
-      "used": 3495,
-      "remaining": 1005,
+      "used": 3405,
+      "remaining": 1095,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -241,19 +254,6 @@
       "status": "normal"
     },
     {
-      "team": "重庆五星上将",
-      "leader": "肖家兴、向洪佳",
-      "display": "重庆五星上将（肖家兴、向洪佳）",
-      "projects": [
-        "重庆五星上将-肖家兴"
-      ],
-      "used": 2405,
-      "remaining": 2095,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
@@ -286,8 +286,8 @@
       "projects": [
         "云云队-刘桂园"
       ],
-      "used": 345,
-      "remaining": 4155,
+      "used": 393,
+      "remaining": 4107,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -332,5 +332,10 @@
       "status": "idle"
     }
   ],
-  "unmatched": []
+  "unmatched": [
+    {
+      "projectName": "未命名项目(5363d1)",
+      "used": 491
+    }
+  ]
 }
