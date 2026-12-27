@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 10:25",
+  "updatedAt": "2026-12-27 10:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 64394,
+  "totalUsed": 65274,
   "teams": [
     {
       "team": "QwC",
@@ -189,6 +189,19 @@
       "status": "normal"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 1807,
+      "remaining": 2693,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -210,19 +223,6 @@
       ],
       "used": 1620,
       "remaining": 2880,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
-      "projects": [
-        "自造组-孙陈洁"
-      ],
-      "used": 927,
-      "remaining": 3573,
       "over": 0,
       "overFee": 0,
       "status": "normal"
