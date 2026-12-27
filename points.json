@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 22:15",
+  "updatedAt": "2026-12-27 22:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 88046,
+  "totalUsed": 88622,
   "teams": [
     {
       "team": "QwC",
@@ -111,6 +111,19 @@
       "status": "over"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 4445,
+      "remaining": 55,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -119,19 +132,6 @@
       ],
       "used": 4426,
       "remaining": 74,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 4229,
-      "remaining": 271,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -260,8 +260,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 804,
-      "remaining": 3696,
+      "used": 1164,
+      "remaining": 3336,
       "over": 0,
       "overFee": 0,
       "status": "normal"
