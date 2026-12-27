@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 14:40",
+  "updatedAt": "2026-12-27 14:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 71689,
+  "totalUsed": 72983,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 8024,
+      "used": 8096,
       "remaining": 0,
-      "over": 3524,
-      "overFee": 234.93,
+      "over": 3596,
+      "overFee": 239.73,
       "status": "over"
     },
     {
@@ -72,14 +72,27 @@
       "status": "warn"
     },
     {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [
+        "try1try-张钰菁"
+      ],
+      "used": 4212,
+      "remaining": 288,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "卡弗队",
       "leader": "黄礼",
       "display": "卡弗队（黄礼）",
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 4103,
-      "remaining": 397,
+      "used": 4186,
+      "remaining": 314,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -91,8 +104,8 @@
       "projects": [
         "重在参与队-谢阳"
       ],
-      "used": 3755,
-      "remaining": 745,
+      "used": 4014,
+      "remaining": 486,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -122,19 +135,6 @@
       "over": 0,
       "overFee": 0,
       "status": "warn"
-    },
-    {
-      "team": "try1try",
-      "leader": "张钰菁",
-      "display": "try1try（张钰菁）",
-      "projects": [
-        "try1try-张钰菁"
-      ],
-      "used": 3456,
-      "remaining": 1044,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
     },
     {
       "team": "啊啊啊487太绅士了",
@@ -195,8 +195,8 @@
       "projects": [
         "自造组-孙陈洁"
       ],
-      "used": 2407,
-      "remaining": 2093,
+      "used": 2531,
+      "remaining": 1969,
       "over": 0,
       "overFee": 0,
       "status": "normal"
