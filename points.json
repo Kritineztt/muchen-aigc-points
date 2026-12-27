@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 11:55",
+  "updatedAt": "2026-12-27 12:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 66470,
+  "totalUsed": 67745,
   "teams": [
     {
       "team": "QwC",
@@ -91,11 +91,24 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3614,
-      "remaining": 886,
+      "used": 3621,
+      "remaining": 879,
       "over": 0,
       "overFee": 0,
       "status": "warn"
+    },
+    {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 3371,
+      "remaining": 1129,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
     },
     {
       "team": "啊啊啊487太绅士了",
@@ -106,19 +119,6 @@
       ],
       "used": 3370,
       "remaining": 1130,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 3111,
-      "remaining": 1389,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -202,6 +202,19 @@
       "status": "normal"
     },
     {
+      "team": "try1try",
+      "leader": "张钰菁",
+      "display": "try1try（张钰菁）",
+      "projects": [
+        "try1try-张钰菁"
+      ],
+      "used": 2016,
+      "remaining": 2484,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -223,19 +236,6 @@
       ],
       "used": 1620,
       "remaining": 2880,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "try1try",
-      "leader": "张钰菁",
-      "display": "try1try（张钰菁）",
-      "projects": [
-        "try1try-张钰菁"
-      ],
-      "used": 1008,
-      "remaining": 3492,
       "over": 0,
       "overFee": 0,
       "status": "normal"
