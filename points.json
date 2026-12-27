@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 04:50",
+  "updatedAt": "2026-12-28 04:55",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 99575,
+  "totalUsed": 99762,
   "teams": [
     {
       "team": "QwC",
@@ -286,8 +286,8 @@
       "projects": [
         "爬坡上坎-李俞东"
       ],
-      "used": 1450,
-      "remaining": 3050,
+      "used": 1637,
+      "remaining": 2863,
       "over": 0,
       "overFee": 0,
       "status": "normal"
