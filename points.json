@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 17:15",
+  "updatedAt": "2026-12-27 17:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 76389,
+  "totalUsed": 76461,
   "teams": [
     {
       "team": "QwC",
@@ -247,8 +247,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 862,
-      "remaining": 3638,
+      "used": 934,
+      "remaining": 3566,
       "over": 0,
       "overFee": 0,
       "status": "normal"
