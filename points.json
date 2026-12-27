@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 19:35",
+  "updatedAt": "2026-12-27 19:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 83744,
+  "totalUsed": 84179,
   "teams": [
     {
       "team": "QwC",
@@ -150,6 +150,19 @@
       "status": "warn"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 3690,
+      "remaining": 810,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -158,19 +171,6 @@
       ],
       "used": 3674,
       "remaining": 826,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 3555,
-      "remaining": 945,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -260,8 +260,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 360,
-      "remaining": 4140,
+      "used": 660,
+      "remaining": 3840,
       "over": 0,
       "overFee": 0,
       "status": "normal"
