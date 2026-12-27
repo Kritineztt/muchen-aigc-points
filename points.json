@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 16:40",
+  "updatedAt": "2026-12-27 16:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 75677,
+  "totalUsed": 75683,
   "teams": [
     {
       "team": "QwC",
@@ -65,10 +65,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 5115,
+      "used": 5121,
       "remaining": 0,
-      "over": 615,
-      "overFee": 41.0,
+      "over": 621,
+      "overFee": 41.4,
       "status": "over"
     },
     {
