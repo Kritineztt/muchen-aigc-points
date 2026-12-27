@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 18:45",
+  "updatedAt": "2026-12-27 18:50",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 79415,
+  "totalUsed": 80057,
   "teams": [
     {
       "team": "QwC",
@@ -39,10 +39,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 6496,
+      "used": 6550,
       "remaining": 0,
-      "over": 1996,
-      "overFee": 133.07,
+      "over": 2050,
+      "overFee": 136.67,
       "status": "over"
     },
     {
@@ -104,8 +104,8 @@
       "projects": [
         "1234队-任玉婷"
       ],
-      "used": 4370,
-      "remaining": 130,
+      "used": 4398,
+      "remaining": 102,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -143,8 +143,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 3959,
-      "remaining": 541,
+      "used": 4024,
+      "remaining": 476,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -176,6 +176,19 @@
       "status": "normal"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 2803,
+      "remaining": 1697,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "自造组",
       "leader": "孙陈洁、姬博文",
       "display": "自造组（孙陈洁、姬博文）",
@@ -184,19 +197,6 @@
       ],
       "used": 2635,
       "remaining": 1865,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 2569,
-      "remaining": 1931,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -215,6 +215,19 @@
       "status": "normal"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 1881,
+      "remaining": 2619,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -223,19 +236,6 @@
       ],
       "used": 1692,
       "remaining": 2808,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 1620,
-      "remaining": 2880,
       "over": 0,
       "overFee": 0,
       "status": "normal"
