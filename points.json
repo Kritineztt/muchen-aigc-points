@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 19:45",
+  "updatedAt": "2026-12-27 19:50",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 23,
-  "totalUsed": 84539,
+  "totalUsed": 84691,
   "teams": [
     {
       "team": "QwC",
@@ -124,6 +124,19 @@
       "status": "warn"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 4140,
+      "remaining": 360,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "瑞奇队",
       "leader": "刘皓汶",
       "display": "瑞奇队（刘皓汶）",
@@ -132,19 +145,6 @@
       ],
       "used": 4066,
       "remaining": 434,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 4050,
-      "remaining": 450,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -195,8 +195,8 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 3235,
-      "remaining": 1265,
+      "used": 3297,
+      "remaining": 1203,
       "over": 0,
       "overFee": 0,
       "status": "normal"
