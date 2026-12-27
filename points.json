@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 21:15",
+  "updatedAt": "2026-12-27 21:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 87228,
+  "totalUsed": 87374,
   "teams": [
     {
       "team": "QwC",
@@ -137,6 +137,19 @@
       "status": "warn"
     },
     {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 4165,
+      "remaining": 335,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "瑞奇队",
       "leader": "刘皓汶",
       "display": "瑞奇队（刘皓汶）",
@@ -150,27 +163,14 @@
       "status": "warn"
     },
     {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 4035,
-      "remaining": 465,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "对对对",
       "leader": "陈昱江、杜剑锋",
       "display": "对对对（陈昱江、杜剑锋）",
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 3946,
-      "remaining": 554,
+      "used": 3962,
+      "remaining": 538,
       "over": 0,
       "overFee": 0,
       "status": "warn"
