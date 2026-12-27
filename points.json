@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 01:10",
+  "updatedAt": "2026-12-28 01:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 92031,
+  "totalUsed": 92948,
   "teams": [
     {
       "team": "QwC",
@@ -117,10 +117,10 @@
       "projects": [
         "重在参与队-谢阳"
       ],
-      "used": 4533,
+      "used": 4534,
       "remaining": 0,
-      "over": 33,
-      "overFee": 2.2,
+      "over": 34,
+      "overFee": 2.27,
       "status": "over"
     },
     {
@@ -189,6 +189,19 @@
       "status": "warn"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 3495,
+      "remaining": 1005,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -202,27 +215,14 @@
       "status": "normal"
     },
     {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
-      "projects": [
-        "自造组-孙陈洁"
-      ],
-      "used": 3035,
-      "remaining": 1465,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
       "projects": [
         "南滨路"
       ],
-      "used": 2892,
-      "remaining": 1608,
+      "used": 3252,
+      "remaining": 1248,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -286,8 +286,8 @@
       "projects": [
         "云云队-刘桂园"
       ],
-      "used": 249,
-      "remaining": 4251,
+      "used": 345,
+      "remaining": 4155,
       "over": 0,
       "overFee": 0,
       "status": "normal"
