@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 14:55",
+  "updatedAt": "2026-12-27 15:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 73958,
+  "totalUsed": 74087,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 8096,
+      "used": 8168,
       "remaining": 0,
-      "over": 3596,
-      "overFee": 239.73,
+      "over": 3668,
+      "overFee": 244.53,
       "status": "over"
     },
     {
@@ -85,6 +85,19 @@
       "status": "warn"
     },
     {
+      "team": "卡弗队",
+      "leader": "黄礼",
+      "display": "卡弗队（黄礼）",
+      "projects": [
+        "卡佛队-黄礼"
+      ],
+      "used": 4243,
+      "remaining": 257,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "try1try",
       "leader": "张钰菁",
       "display": "try1try（张钰菁）",
@@ -93,19 +106,6 @@
       ],
       "used": 4212,
       "remaining": 288,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "卡弗队",
-      "leader": "黄礼",
-      "display": "卡弗队（黄礼）",
-      "projects": [
-        "卡佛队-黄礼"
-      ],
-      "used": 4186,
-      "remaining": 314,
       "over": 0,
       "overFee": 0,
       "status": "warn"
