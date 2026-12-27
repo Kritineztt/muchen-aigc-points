@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 13:35",
+  "updatedAt": "2026-12-27 13:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 69573,
+  "totalUsed": 69935,
   "teams": [
     {
       "team": "QwC",
@@ -13,10 +13,10 @@
       "projects": [
         "QwC-柴文桥"
       ],
-      "used": 7548,
+      "used": 7764,
       "remaining": 0,
-      "over": 3048,
-      "overFee": 203.2,
+      "over": 3264,
+      "overFee": 217.6,
       "status": "over"
     },
     {
@@ -156,8 +156,8 @@
       "projects": [
         "重在参与队-谢阳"
       ],
-      "used": 2858,
-      "remaining": 1642,
+      "used": 3004,
+      "remaining": 1496,
       "over": 0,
       "overFee": 0,
       "status": "normal"
