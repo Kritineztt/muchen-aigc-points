@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 11:35",
+  "updatedAt": "2026-12-27 11:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 65658,
+  "totalUsed": 66366,
   "teams": [
     {
       "team": "QwC",
@@ -176,6 +176,19 @@
       "status": "normal"
     },
     {
+      "team": "自造组",
+      "leader": "孙陈洁、姬博文",
+      "display": "自造组（孙陈洁、姬博文）",
+      "projects": [
+        "自造组-孙陈洁"
+      ],
+      "used": 2407,
+      "remaining": 2093,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "对对对",
       "leader": "陈昱江、杜剑锋",
       "display": "对对对（陈昱江、杜剑锋）",
@@ -184,19 +197,6 @@
       ],
       "used": 2269,
       "remaining": 2231,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "自造组",
-      "leader": "孙陈洁、姬博文",
-      "display": "自造组（孙陈洁、姬博文）",
-      "projects": [
-        "自造组-孙陈洁"
-      ],
-      "used": 1807,
-      "remaining": 2693,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -234,8 +234,8 @@
       "projects": [
         "try1try-张钰菁"
       ],
-      "used": 900,
-      "remaining": 3600,
+      "used": 1008,
+      "remaining": 3492,
       "over": 0,
       "overFee": 0,
       "status": "normal"
