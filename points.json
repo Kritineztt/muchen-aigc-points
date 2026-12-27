@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 00:05",
+  "updatedAt": "2026-12-28 00:10",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 90112,
+  "totalUsed": 90388,
   "teams": [
     {
       "team": "QwC",
@@ -247,8 +247,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 2112,
-      "remaining": 2388,
+      "used": 2388,
+      "remaining": 2112,
       "over": 0,
       "overFee": 0,
       "status": "normal"
