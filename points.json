@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 23:25",
+  "updatedAt": "2026-12-27 23:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 89188,
+  "totalUsed": 90028,
   "teams": [
     {
       "team": "QwC",
@@ -247,8 +247,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 1668,
-      "remaining": 2832,
+      "used": 2028,
+      "remaining": 2472,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -260,8 +260,21 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 1366,
-      "remaining": 3134,
+      "used": 1510,
+      "remaining": 2990,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
+      "team": "爬坡上坎",
+      "leader": "李俞东",
+      "display": "爬坡上坎（李俞东）",
+      "projects": [
+        "爬坡上坎-李俞东"
+      ],
+      "used": 384,
+      "remaining": 4116,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -288,19 +301,6 @@
       ],
       "used": 55,
       "remaining": 4445,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "爬坡上坎",
-      "leader": "李俞东",
-      "display": "爬坡上坎（李俞东）",
-      "projects": [
-        "爬坡上坎-李俞东"
-      ],
-      "used": 48,
-      "remaining": 4452,
       "over": 0,
       "overFee": 0,
       "status": "normal"
