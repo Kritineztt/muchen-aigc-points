@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 03:35",
+  "updatedAt": "2026-12-28 03:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 97875,
+  "totalUsed": 98651,
   "teams": [
     {
       "team": "QwC",
@@ -189,6 +189,19 @@
       "status": "warn"
     },
     {
+      "team": "南滨路吹完风",
+      "leader": "华婧",
+      "display": "南滨路吹完风（华婧）",
+      "projects": [
+        "南滨路"
+      ],
+      "used": 3751,
+      "remaining": 749,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -197,19 +210,6 @@
       ],
       "used": 3674,
       "remaining": 826,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "南滨路吹完风",
-      "leader": "华婧",
-      "display": "南滨路吹完风（华婧）",
-      "projects": [
-        "南滨路"
-      ],
-      "used": 3612,
-      "remaining": 888,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -241,6 +241,19 @@
       "status": "normal"
     },
     {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 2835,
+      "remaining": 1665,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -249,19 +262,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 2342,
-      "remaining": 2158,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -286,8 +286,8 @@
       "projects": [
         "爬坡上坎-李俞东"
       ],
-      "used": 1090,
-      "remaining": 3410,
+      "used": 1234,
+      "remaining": 3266,
       "over": 0,
       "overFee": 0,
       "status": "normal"
