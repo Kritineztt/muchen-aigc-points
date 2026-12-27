@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 22:00",
+  "updatedAt": "2026-12-27 22:05",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 87794,
+  "totalUsed": 88046,
   "teams": [
     {
       "team": "QwC",
@@ -26,10 +26,10 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 7351,
+      "used": 7387,
       "remaining": 0,
-      "over": 2851,
-      "overFee": 190.07,
+      "over": 2887,
+      "overFee": 192.47,
       "status": "over"
     },
     {
@@ -124,6 +124,19 @@
       "status": "warn"
     },
     {
+      "team": "对对对",
+      "leader": "陈昱江、杜剑锋",
+      "display": "对对对（陈昱江、杜剑锋）",
+      "projects": [
+        "对对对-陈昱江"
+      ],
+      "used": 4229,
+      "remaining": 271,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "try1try",
       "leader": "张钰菁",
       "display": "try1try（张钰菁）",
@@ -158,19 +171,6 @@
       ],
       "used": 4066,
       "remaining": 434,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "对对对",
-      "leader": "陈昱江、杜剑锋",
-      "display": "对对对（陈昱江、杜剑锋）",
-      "projects": [
-        "对对对-陈昱江"
-      ],
-      "used": 4013,
-      "remaining": 487,
       "over": 0,
       "overFee": 0,
       "status": "warn"
