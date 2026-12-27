@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 22:30",
+  "updatedAt": "2026-12-27 22:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 88622,
+  "totalUsed": 88852,
   "teams": [
     {
       "team": "QwC",
@@ -117,11 +117,11 @@
       "projects": [
         "对对对-陈昱江"
       ],
-      "used": 4445,
-      "remaining": 55,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
+      "used": 4507,
+      "remaining": 0,
+      "over": 7,
+      "overFee": 0.47,
+      "status": "over"
     },
     {
       "team": "大冰的小屋",
@@ -260,8 +260,8 @@
       "projects": [
         "南滨路"
       ],
-      "used": 1164,
-      "remaining": 3336,
+      "used": 1332,
+      "remaining": 3168,
       "over": 0,
       "overFee": 0,
       "status": "normal"
