@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 11:45",
+  "updatedAt": "2026-12-27 11:50",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 66366,
+  "totalUsed": 66470,
   "teams": [
     {
       "team": "QwC",
@@ -111,6 +111,19 @@
       "status": "normal"
     },
     {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 3111,
+      "remaining": 1389,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
@@ -132,19 +145,6 @@
       ],
       "used": 3028,
       "remaining": 1472,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 3007,
-      "remaining": 1493,
       "over": 0,
       "overFee": 0,
       "status": "normal"
