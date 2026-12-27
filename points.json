@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27 10:30",
+  "updatedAt": "2026-12-27 10:35",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 24,
   "activeTeams": 22,
-  "totalUsed": 65274,
+  "totalUsed": 65328,
   "teams": [
     {
       "team": "QwC",
@@ -65,8 +65,8 @@
       "projects": [
         "大冰的小屋-王子若"
       ],
-      "used": 4404,
-      "remaining": 96,
+      "used": 4426,
+      "remaining": 74,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -91,11 +91,11 @@
       "projects": [
         "卡佛队-黄礼"
       ],
-      "used": 3490,
-      "remaining": 1010,
+      "used": 3522,
+      "remaining": 978,
       "over": 0,
       "overFee": 0,
-      "status": "normal"
+      "status": "warn"
     },
     {
       "team": "啊啊啊487太绅士了",
