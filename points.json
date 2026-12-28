@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 16:11",
+  "updatedAt": "2026-12-28 16:16",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 113578,
+  "totalUsed": 114078,
   "teams": [
     {
       "team": "QwC",
@@ -215,6 +215,19 @@
       "status": "warn"
     },
     {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 4285,
+      "remaining": 215,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "啊啊啊487太绅士了",
       "leader": "翟浩余",
       "display": "啊啊啊487太绅士了（翟浩余）",
@@ -228,27 +241,14 @@
       "status": "warn"
     },
     {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 4085,
-      "remaining": 415,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
       "projects": [
         "南滨路"
       ],
-      "used": 3871,
-      "remaining": 629,
+      "used": 4171,
+      "remaining": 329,
       "over": 0,
       "overFee": 0,
       "status": "warn"
