@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 08:15",
+  "updatedAt": "2026-12-28 08:20",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 101850,
+  "totalUsed": 102282,
   "teams": [
     {
       "team": "QwC",
@@ -176,6 +176,19 @@
       "status": "warn"
     },
     {
+      "team": "爬坡上坎",
+      "leader": "李俞东",
+      "display": "爬坡上坎（李俞东）",
+      "projects": [
+        "爬坡上坎-李俞东"
+      ],
+      "used": 4157,
+      "remaining": 343,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "瑞奇队",
       "leader": "刘皓汶",
       "display": "瑞奇队（刘皓汶）",
@@ -197,19 +210,6 @@
       ],
       "used": 3871,
       "remaining": 629,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "爬坡上坎",
-      "leader": "李俞东",
-      "display": "爬坡上坎（李俞东）",
-      "projects": [
-        "爬坡上坎-李俞东"
-      ],
-      "used": 3725,
-      "remaining": 775,
       "over": 0,
       "overFee": 0,
       "status": "warn"
