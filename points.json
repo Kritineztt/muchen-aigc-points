@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:55",
+  "updatedAt": "2026-12-28 18:00",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 27,
   "activeTeams": 26,
-  "totalUsed": 121058,
+  "totalUsed": 121216,
   "teams": [
     {
       "team": "QwC",
@@ -267,6 +267,19 @@
       "status": "warn"
     },
     {
+      "team": "树",
+      "leader": "劳业通",
+      "display": "树（劳业通）",
+      "projects": [
+        "树-劳业通"
+      ],
+      "used": 3828,
+      "remaining": 672,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -275,19 +288,6 @@
       ],
       "used": 3674,
       "remaining": 826,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "树",
-      "leader": "劳业通",
-      "display": "树（劳业通）",
-      "projects": [
-        "树-劳业通"
-      ],
-      "used": 3670,
-      "remaining": 830,
       "over": 0,
       "overFee": 0,
       "status": "warn"
