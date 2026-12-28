@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 12:00",
+  "updatedAt": "2026-12-28 12:05",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 105930,
+  "totalUsed": 106441,
   "teams": [
     {
       "team": "QwC",
@@ -85,6 +85,19 @@
       "status": "over"
     },
     {
+      "team": "重在参与队",
+      "leader": "谢阳、李爽、李希",
+      "display": "重在参与队（谢阳、李爽、李希）",
+      "projects": [
+        "重在参与队-谢阳"
+      ],
+      "used": 4966,
+      "remaining": 0,
+      "over": 466,
+      "overFee": 31.07,
+      "status": "over"
+    },
+    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
@@ -108,19 +121,6 @@
       "remaining": 0,
       "over": 235,
       "overFee": 15.67,
-      "status": "over"
-    },
-    {
-      "team": "重在参与队",
-      "leader": "谢阳、李爽、李希",
-      "display": "重在参与队（谢阳、李爽、李希）",
-      "projects": [
-        "重在参与队-谢阳"
-      ],
-      "used": 4534,
-      "remaining": 0,
-      "over": 34,
-      "overFee": 2.27,
       "status": "over"
     },
     {
@@ -163,6 +163,19 @@
       "status": "warn"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 4382,
+      "remaining": 118,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "爬坡上坎",
       "leader": "李俞东",
       "display": "爬坡上坎（李俞东）",
@@ -171,19 +184,6 @@
       ],
       "used": 4359,
       "remaining": 141,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 4303,
-      "remaining": 197,
       "over": 0,
       "overFee": 0,
       "status": "warn"
