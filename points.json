@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 11:25",
+  "updatedAt": "2026-12-28 11:30",
   "quota": 4500,
   "warnThreshold": 3500,
-  "totalTeams": 25,
-  "activeTeams": 24,
-  "totalUsed": 103265,
+  "totalTeams": 26,
+  "activeTeams": 25,
+  "totalUsed": 104760,
   "teams": [
     {
       "team": "QwC",
@@ -78,10 +78,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 5722,
+      "used": 5776,
       "remaining": 0,
-      "over": 1222,
-      "overFee": 81.47,
+      "over": 1276,
+      "overFee": 85.07,
       "status": "over"
     },
     {
@@ -195,8 +195,8 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 4066,
-      "remaining": 434,
+      "used": 4145,
+      "remaining": 355,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -293,6 +293,19 @@
       "status": "normal"
     },
     {
+      "team": "有请下一队",
+      "leader": "李佳洁",
+      "display": "有请下一队（李佳洁）",
+      "projects": [
+        "有请下一队-李佳洁"
+      ],
+      "used": 1362,
+      "remaining": 3138,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "章鱼对对队",
       "leader": "张钰婕",
       "display": "章鱼对对队（张钰婕）",
@@ -332,10 +345,5 @@
       "status": "idle"
     }
   ],
-  "unmatched": [
-    {
-      "projectName": "未命名项目(5363d1)",
-      "used": 1362
-    }
-  ]
+  "unmatched": []
 }
