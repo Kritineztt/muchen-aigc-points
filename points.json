@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 15:56",
+  "updatedAt": "2026-12-28 16:01",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 112768,
+  "totalUsed": 113506,
   "teams": [
     {
       "team": "QwC",
@@ -52,10 +52,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 6397,
+      "used": 6622,
       "remaining": 0,
-      "over": 1897,
-      "overFee": 126.47,
+      "over": 2122,
+      "overFee": 141.47,
       "status": "over"
     },
     {
@@ -221,8 +221,21 @@
       "projects": [
         "啊啊啊487太绅士了-翟浩余"
       ],
-      "used": 4048,
-      "remaining": 452,
+      "used": 4182,
+      "remaining": 318,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 4085,
+      "remaining": 415,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -236,19 +249,6 @@
       ],
       "used": 3871,
       "remaining": 629,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 3792,
-      "remaining": 708,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 2854,
-      "remaining": 1646,
+      "used": 2940,
+      "remaining": 1560,
       "over": 0,
       "overFee": 0,
       "status": "normal"
