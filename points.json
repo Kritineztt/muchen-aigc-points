@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:05",
+  "updatedAt": "2026-12-28 17:10",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 115432,
+  "totalUsed": 116010,
   "teams": [
     {
       "team": "QwC",
@@ -52,10 +52,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 6892,
+      "used": 7000,
       "remaining": 0,
-      "over": 2392,
-      "overFee": 159.47,
+      "over": 2500,
+      "overFee": 166.67,
       "status": "over"
     },
     {
@@ -137,6 +137,19 @@
       "status": "over"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 4636,
+      "remaining": 0,
+      "over": 136,
+      "overFee": 9.07,
+      "status": "over"
+    },
+    {
       "team": "对对对",
       "leader": "陈昱江、杜剑锋",
       "display": "对对对（陈昱江、杜剑锋）",
@@ -182,8 +195,8 @@
       "projects": [
         "云云队-刘桂园"
       ],
-      "used": 4451,
-      "remaining": 49,
+      "used": 4455,
+      "remaining": 45,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -210,19 +223,6 @@
       ],
       "used": 4419,
       "remaining": 81,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 4382,
-      "remaining": 118,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 3210,
-      "remaining": 1290,
+      "used": 3422,
+      "remaining": 1078,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -348,7 +348,7 @@
   "unmatched": [
     {
       "projectName": "未命名项目(2df7b2)",
-      "used": 1
+      "used": 4215
     }
   ]
 }
