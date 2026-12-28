@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 14:01",
+  "updatedAt": "2026-12-28 14:06",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 108477,
+  "totalUsed": 108752,
   "teams": [
     {
       "team": "QwC",
@@ -163,27 +163,14 @@
       "status": "warn"
     },
     {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 4382,
-      "remaining": 118,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "爬坡上坎",
       "leader": "李俞东",
       "display": "爬坡上坎（李俞东）",
       "projects": [
         "爬坡上坎-李俞东"
       ],
-      "used": 4359,
-      "remaining": 141,
+      "used": 4419,
+      "remaining": 81,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -195,8 +182,21 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 4295,
-      "remaining": 205,
+      "used": 4399,
+      "remaining": 101,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 4382,
+      "remaining": 118,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -254,6 +254,19 @@
       "status": "normal"
     },
     {
+      "team": "有请下一队",
+      "leader": "李佳洁",
+      "display": "有请下一队（李佳洁）",
+      "projects": [
+        "有请下一队-李佳洁"
+      ],
+      "used": 3231,
+      "remaining": 1269,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "云云队",
       "leader": "刘桂园",
       "display": "云云队（刘桂园）",
@@ -262,19 +275,6 @@
       ],
       "used": 3123,
       "remaining": 1377,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "有请下一队",
-      "leader": "李佳洁",
-      "display": "有请下一队（李佳洁）",
-      "projects": [
-        "有请下一队-李佳洁"
-      ],
-      "used": 3120,
-      "remaining": 1380,
       "over": 0,
       "overFee": 0,
       "status": "normal"
