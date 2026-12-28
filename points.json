@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:15",
+  "updatedAt": "2026-12-28 17:20",
   "quota": 4500,
   "warnThreshold": 3500,
-  "totalTeams": 26,
-  "activeTeams": 25,
-  "totalUsed": 116147,
+  "totalTeams": 27,
+  "activeTeams": 26,
+  "totalUsed": 120484,
   "teams": [
     {
       "team": "QwC",
@@ -104,10 +104,10 @@
       "projects": [
         "啊啊啊487太绅士了-翟浩余"
       ],
-      "used": 4974,
+      "used": 5046,
       "remaining": 0,
-      "over": 474,
-      "overFee": 31.6,
+      "over": 546,
+      "overFee": 36.4,
       "status": "over"
     },
     {
@@ -241,6 +241,19 @@
       "status": "warn"
     },
     {
+      "team": "无无无",
+      "leader": "陈一丹",
+      "display": "无无无（陈一丹）",
+      "projects": [
+        "无无无-陈一丹"
+      ],
+      "used": 4215,
+      "remaining": 285,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
@@ -286,11 +299,11 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 3486,
-      "remaining": 1014,
+      "used": 3536,
+      "remaining": 964,
       "over": 0,
       "overFee": 0,
-      "status": "normal"
+      "status": "warn"
     },
     {
       "team": "星河",
@@ -345,10 +358,5 @@
       "status": "idle"
     }
   ],
-  "unmatched": [
-    {
-      "projectName": "未命名项目(2df7b2)",
-      "used": 4215
-    }
-  ]
+  "unmatched": []
 }
