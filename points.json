@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 15:16",
+  "updatedAt": "2026-12-28 15:21",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 109794,
+  "totalUsed": 111319,
   "teams": [
     {
       "team": "QwC",
@@ -78,10 +78,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 6136,
+      "used": 6181,
       "remaining": 0,
-      "over": 1636,
-      "overFee": 109.07,
+      "over": 1681,
+      "overFee": 112.07,
       "status": "over"
     },
     {
@@ -91,10 +91,10 @@
       "projects": [
         "重在参与队-谢阳"
       ],
-      "used": 5574,
+      "used": 5942,
       "remaining": 0,
-      "over": 1074,
-      "overFee": 71.6,
+      "over": 1442,
+      "overFee": 96.13,
       "status": "over"
     },
     {
@@ -208,8 +208,21 @@
       "projects": [
         "有请下一队-李佳洁"
       ],
-      "used": 3897,
-      "remaining": 603,
+      "used": 4119,
+      "remaining": 381,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
+      "team": "啊啊啊487太绅士了",
+      "leader": "翟浩余",
+      "display": "啊啊啊487太绅士了（翟浩余）",
+      "projects": [
+        "啊啊啊487太绅士了-翟浩余"
+      ],
+      "used": 4048,
+      "remaining": 452,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -254,19 +267,6 @@
       "status": "warn"
     },
     {
-      "team": "啊啊啊487太绅士了",
-      "leader": "翟浩余",
-      "display": "啊啊啊487太绅士了（翟浩余）",
-      "projects": [
-        "啊啊啊487太绅士了-翟浩余"
-      ],
-      "used": 3398,
-      "remaining": 1102,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "云云队",
       "leader": "刘桂园",
       "display": "云云队（刘桂园）",
@@ -299,8 +299,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 2302,
-      "remaining": 2198,
+      "used": 2542,
+      "remaining": 1958,
       "over": 0,
       "overFee": 0,
       "status": "normal"
