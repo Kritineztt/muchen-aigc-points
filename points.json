@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 11:35",
+  "updatedAt": "2026-12-28 11:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 104760,
+  "totalUsed": 105273,
   "teams": [
     {
       "team": "QwC",
@@ -78,10 +78,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 5776,
+      "used": 5830,
       "remaining": 0,
-      "over": 1276,
-      "overFee": 85.07,
+      "over": 1330,
+      "overFee": 88.67,
       "status": "over"
     },
     {
@@ -176,6 +176,19 @@
       "status": "warn"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 4224,
+      "remaining": 276,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "我们做得真队",
       "leader": "李欣蓉等",
       "display": "我们做得真队（李欣蓉等）",
@@ -184,19 +197,6 @@
       ],
       "used": 4165,
       "remaining": 335,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 4145,
-      "remaining": 355,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -299,8 +299,8 @@
       "projects": [
         "有请下一队-李佳洁"
       ],
-      "used": 1362,
-      "remaining": 3138,
+      "used": 1742,
+      "remaining": 2758,
       "over": 0,
       "overFee": 0,
       "status": "normal"
