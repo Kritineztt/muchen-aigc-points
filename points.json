@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:35",
+  "updatedAt": "2026-12-28 17:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 27,
   "activeTeams": 26,
-  "totalUsed": 120548,
+  "totalUsed": 120779,
   "teams": [
     {
       "team": "QwC",
@@ -104,10 +104,10 @@
       "projects": [
         "啊啊啊487太绅士了-翟浩余"
       ],
-      "used": 5104,
+      "used": 5299,
       "remaining": 0,
-      "over": 604,
-      "overFee": 40.27,
+      "over": 799,
+      "overFee": 53.27,
       "status": "over"
     },
     {
@@ -280,6 +280,19 @@
       "status": "warn"
     },
     {
+      "team": "树",
+      "leader": "劳业通",
+      "display": "树（劳业通）",
+      "projects": [
+        "树-劳业通"
+      ],
+      "used": 3572,
+      "remaining": 928,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -288,19 +301,6 @@
       ],
       "used": 3565,
       "remaining": 935,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "树",
-      "leader": "劳业通",
-      "display": "树（劳业通）",
-      "projects": [
-        "树-劳业通"
-      ],
-      "used": 3536,
-      "remaining": 964,
       "over": 0,
       "overFee": 0,
       "status": "warn"
