@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 16:41",
+  "updatedAt": "2026-12-28 16:46",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 115318,
+  "totalUsed": 115432,
   "teams": [
     {
       "team": "QwC",
@@ -52,10 +52,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 6784,
+      "used": 6892,
       "remaining": 0,
-      "over": 2284,
-      "overFee": 152.27,
+      "over": 2392,
+      "overFee": 159.47,
       "status": "over"
     },
     {
@@ -182,8 +182,8 @@
       "projects": [
         "云云队-刘桂园"
       ],
-      "used": 4445,
-      "remaining": 55,
+      "used": 4451,
+      "remaining": 49,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -345,5 +345,10 @@
       "status": "idle"
     }
   ],
-  "unmatched": []
+  "unmatched": [
+    {
+      "projectName": "未命名项目(2df7b2)",
+      "used": 1
+    }
+  ]
 }
