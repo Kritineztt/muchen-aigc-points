@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:10",
+  "updatedAt": "2026-12-28 17:15",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 116010,
+  "totalUsed": 116147,
   "teams": [
     {
       "team": "QwC",
@@ -98,6 +98,19 @@
       "status": "over"
     },
     {
+      "team": "啊啊啊487太绅士了",
+      "leader": "翟浩余",
+      "display": "啊啊啊487太绅士了（翟浩余）",
+      "projects": [
+        "啊啊啊487太绅士了-翟浩余"
+      ],
+      "used": 4974,
+      "remaining": 0,
+      "over": 474,
+      "overFee": 31.6,
+      "status": "over"
+    },
+    {
       "team": "1234队",
       "leader": "任玉婷",
       "display": "1234队（任玉婷）",
@@ -108,19 +121,6 @@
       "remaining": 0,
       "over": 454,
       "overFee": 30.27,
-      "status": "over"
-    },
-    {
-      "team": "啊啊啊487太绅士了",
-      "leader": "翟浩余",
-      "display": "啊啊啊487太绅士了（翟浩余）",
-      "projects": [
-        "啊啊啊487太绅士了-翟浩余"
-      ],
-      "used": 4902,
-      "remaining": 0,
-      "over": 402,
-      "overFee": 26.8,
       "status": "over"
     },
     {
@@ -143,10 +143,10 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 4636,
+      "used": 4637,
       "remaining": 0,
-      "over": 136,
-      "overFee": 9.07,
+      "over": 137,
+      "overFee": 9.13,
       "status": "over"
     },
     {
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 3422,
-      "remaining": 1078,
+      "used": 3486,
+      "remaining": 1014,
       "over": 0,
       "overFee": 0,
       "status": "normal"
