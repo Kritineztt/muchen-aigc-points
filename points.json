@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 10:25",
+  "updatedAt": "2026-12-28 10:48",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 25,
   "activeTeams": 24,
-  "totalUsed": 102484,
+  "totalUsed": 103112,
   "teams": [
     {
       "team": "QwC",
@@ -78,10 +78,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 5049,
+      "used": 5569,
       "remaining": 0,
-      "over": 549,
-      "overFee": 36.6,
+      "over": 1069,
+      "overFee": 71.27,
       "status": "over"
     },
     {
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 1654,
-      "remaining": 2846,
+      "used": 1762,
+      "remaining": 2738,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -335,7 +335,7 @@
   "unmatched": [
     {
       "projectName": "未命名项目(5363d1)",
-      "used": 982
+      "used": 1362
     }
   ]
 }
