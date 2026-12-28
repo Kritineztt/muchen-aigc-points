@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 15:41",
+  "updatedAt": "2026-12-28 15:46",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 112515,
+  "totalUsed": 112768,
   "teams": [
     {
       "team": "QwC",
@@ -46,6 +46,19 @@
       "status": "over"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 6397,
+      "remaining": 0,
+      "over": 1897,
+      "overFee": 126.47,
+      "status": "over"
+    },
+    {
       "team": "messier",
       "leader": "牟俊州",
       "display": "messier（牟俊州）",
@@ -56,19 +69,6 @@
       "remaining": 0,
       "over": 1872,
       "overFee": 124.8,
-      "status": "over"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 6280,
-      "remaining": 0,
-      "over": 1780,
-      "overFee": 118.67,
       "status": "over"
     },
     {
@@ -241,6 +241,19 @@
       "status": "warn"
     },
     {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 3792,
+      "remaining": 708,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "五谷丰登",
       "leader": "吴金蔚、谷静怡",
       "display": "五谷丰登（吴金蔚、谷静怡）",
@@ -249,19 +262,6 @@
       ],
       "used": 3674,
       "remaining": 826,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 3656,
-      "remaining": 844,
       "over": 0,
       "overFee": 0,
       "status": "warn"
