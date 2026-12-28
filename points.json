@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:20",
+  "updatedAt": "2026-12-28 17:25",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 27,
   "activeTeams": 26,
-  "totalUsed": 120484,
+  "totalUsed": 120548,
   "teams": [
     {
       "team": "QwC",
@@ -104,10 +104,10 @@
       "projects": [
         "啊啊啊487太绅士了-翟浩余"
       ],
-      "used": 5046,
+      "used": 5104,
       "remaining": 0,
-      "over": 546,
-      "overFee": 36.4,
+      "over": 604,
+      "overFee": 40.27,
       "status": "over"
     },
     {
@@ -143,10 +143,10 @@
       "projects": [
         "瑞奇队-刘皓汶"
       ],
-      "used": 4637,
+      "used": 4643,
       "remaining": 0,
-      "over": 137,
-      "overFee": 9.13,
+      "over": 143,
+      "overFee": 9.53,
       "status": "over"
     },
     {
