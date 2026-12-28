@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 12:25",
+  "updatedAt": "2026-12-28 12:30",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 107102,
+  "totalUsed": 107213,
   "teams": [
     {
       "team": "QwC",
@@ -286,8 +286,8 @@
       "projects": [
         "有请下一队-李佳洁"
       ],
-      "used": 2344,
-      "remaining": 2156,
+      "used": 2455,
+      "remaining": 2045,
       "over": 0,
       "overFee": 0,
       "status": "normal"
