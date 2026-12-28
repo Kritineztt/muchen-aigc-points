@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 16:31",
+  "updatedAt": "2026-12-28 16:36",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 115110,
+  "totalUsed": 115318,
   "teams": [
     {
       "team": "QwC",
@@ -176,6 +176,19 @@
       "status": "warn"
     },
     {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 4445,
+      "remaining": 55,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -228,19 +241,6 @@
       "status": "warn"
     },
     {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 4285,
-      "remaining": 215,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 3162,
-      "remaining": 1338,
+      "used": 3210,
+      "remaining": 1290,
       "over": 0,
       "overFee": 0,
       "status": "normal"
