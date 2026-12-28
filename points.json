@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 15:01",
+  "updatedAt": "2026-12-28 15:06",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 109544,
+  "totalUsed": 109794,
   "teams": [
     {
       "team": "QwC",
@@ -202,6 +202,19 @@
       "status": "warn"
     },
     {
+      "team": "有请下一队",
+      "leader": "李佳洁",
+      "display": "有请下一队（李佳洁）",
+      "projects": [
+        "有请下一队-李佳洁"
+      ],
+      "used": 3897,
+      "remaining": 603,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
@@ -210,19 +223,6 @@
       ],
       "used": 3871,
       "remaining": 629,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
-      "team": "有请下一队",
-      "leader": "李佳洁",
-      "display": "有请下一队（李佳洁）",
-      "projects": [
-        "有请下一队-李佳洁"
-      ],
-      "used": 3675,
-      "remaining": 825,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -260,8 +260,8 @@
       "projects": [
         "啊啊啊487太绅士了-翟浩余"
       ],
-      "used": 3370,
-      "remaining": 1130,
+      "used": 3398,
+      "remaining": 1102,
       "over": 0,
       "overFee": 0,
       "status": "normal"
