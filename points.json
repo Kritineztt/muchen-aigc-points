@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 15:26",
+  "updatedAt": "2026-12-28 15:31",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 111319,
+  "totalUsed": 111910,
   "teams": [
     {
       "team": "QwC",
@@ -59,6 +59,19 @@
       "status": "over"
     },
     {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 6280,
+      "remaining": 0,
+      "over": 1780,
+      "overFee": 118.67,
+      "status": "over"
+    },
+    {
       "team": "你真不错",
       "leader": "李振",
       "display": "你真不错（李振）",
@@ -69,19 +82,6 @@
       "remaining": 0,
       "over": 1712,
       "overFee": 114.13,
-      "status": "over"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 6181,
-      "remaining": 0,
-      "over": 1681,
-      "overFee": 112.07,
       "status": "over"
     },
     {
@@ -150,6 +150,19 @@
       "status": "warn"
     },
     {
+      "team": "我们做得真队",
+      "leader": "李欣蓉等",
+      "display": "我们做得真队（李欣蓉等）",
+      "projects": [
+        "我们做得真队-李欣蓉"
+      ],
+      "used": 4477,
+      "remaining": 23,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "大冰的小屋",
       "leader": "王子若",
       "display": "大冰的小屋（王子若）",
@@ -176,19 +189,6 @@
       "status": "warn"
     },
     {
-      "team": "我们做得真队",
-      "leader": "李欣蓉等",
-      "display": "我们做得真队（李欣蓉等）",
-      "projects": [
-        "我们做得真队-李欣蓉"
-      ],
-      "used": 4399,
-      "remaining": 101,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "瑞奇队",
       "leader": "刘皓汶",
       "display": "瑞奇队（刘皓汶）",
@@ -208,8 +208,8 @@
       "projects": [
         "有请下一队-李佳洁"
       ],
-      "used": 4119,
-      "remaining": 381,
+      "used": 4293,
+      "remaining": 207,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -280,6 +280,19 @@
       "status": "normal"
     },
     {
+      "team": "树",
+      "leader": "劳业通",
+      "display": "树（劳业通）",
+      "projects": [
+        "树-劳业通"
+      ],
+      "used": 2782,
+      "remaining": 1718,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "星河",
       "leader": "杨忠权",
       "display": "星河（杨忠权）",
@@ -288,19 +301,6 @@
       ],
       "used": 2550,
       "remaining": 1950,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
-      "team": "树",
-      "leader": "劳业通",
-      "display": "树（劳业通）",
-      "projects": [
-        "树-劳业通"
-      ],
-      "used": 2542,
-      "remaining": 1958,
       "over": 0,
       "overFee": 0,
       "status": "normal"
