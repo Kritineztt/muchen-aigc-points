@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 16:16",
+  "updatedAt": "2026-12-28 16:21",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 114078,
+  "totalUsed": 114876,
   "teams": [
     {
       "team": "QwC",
@@ -108,6 +108,19 @@
       "remaining": 0,
       "over": 454,
       "overFee": 30.27,
+      "status": "over"
+    },
+    {
+      "team": "啊啊啊487太绅士了",
+      "leader": "翟浩余",
+      "display": "啊啊啊487太绅士了（翟浩余）",
+      "projects": [
+        "啊啊啊487太绅士了-翟浩余"
+      ],
+      "used": 4902,
+      "remaining": 0,
+      "over": 402,
+      "overFee": 26.8,
       "status": "over"
     },
     {
@@ -228,19 +241,6 @@
       "status": "warn"
     },
     {
-      "team": "啊啊啊487太绅士了",
-      "leader": "翟浩余",
-      "display": "啊啊啊487太绅士了（翟浩余）",
-      "projects": [
-        "啊啊啊487太绅士了-翟浩余"
-      ],
-      "used": 4182,
-      "remaining": 318,
-      "over": 0,
-      "overFee": 0,
-      "status": "warn"
-    },
-    {
       "team": "南滨路吹完风",
       "leader": "华婧",
       "display": "南滨路吹完风（华婧）",
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 3012,
-      "remaining": 1488,
+      "used": 3090,
+      "remaining": 1410,
       "over": 0,
       "overFee": 0,
       "status": "normal"
