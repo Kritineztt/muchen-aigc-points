@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 17:40",
+  "updatedAt": "2026-12-28 17:45",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 27,
   "activeTeams": 26,
-  "totalUsed": 120779,
+  "totalUsed": 121046,
   "teams": [
     {
       "team": "QwC",
@@ -52,10 +52,10 @@
       "projects": [
         "无界·UNBOUND-张衔"
       ],
-      "used": 7000,
+      "used": 7054,
       "remaining": 0,
-      "over": 2500,
-      "overFee": 166.67,
+      "over": 2554,
+      "overFee": 170.27,
       "status": "over"
     },
     {
@@ -124,6 +124,19 @@
       "status": "over"
     },
     {
+      "team": "瑞奇队",
+      "leader": "刘皓汶",
+      "display": "瑞奇队（刘皓汶）",
+      "projects": [
+        "瑞奇队-刘皓汶"
+      ],
+      "used": 4770,
+      "remaining": 0,
+      "over": 270,
+      "overFee": 18.0,
+      "status": "over"
+    },
+    {
       "team": "try1try",
       "leader": "张钰菁",
       "display": "try1try（张钰菁）",
@@ -134,19 +147,6 @@
       "remaining": 0,
       "over": 235,
       "overFee": 15.67,
-      "status": "over"
-    },
-    {
-      "team": "瑞奇队",
-      "leader": "刘皓汶",
-      "display": "瑞奇队（刘皓汶）",
-      "projects": [
-        "瑞奇队-刘皓汶"
-      ],
-      "used": 4643,
-      "remaining": 0,
-      "over": 143,
-      "overFee": 9.53,
       "status": "over"
     },
     {
@@ -286,8 +286,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 3572,
-      "remaining": 928,
+      "used": 3658,
+      "remaining": 842,
       "over": 0,
       "overFee": 0,
       "status": "warn"
