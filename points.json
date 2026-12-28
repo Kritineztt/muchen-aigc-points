@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 13:46",
+  "updatedAt": "2026-12-28 13:51",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 108152,
+  "totalUsed": 108477,
   "teams": [
     {
       "team": "QwC",
@@ -91,10 +91,10 @@
       "projects": [
         "重在参与队-谢阳"
       ],
-      "used": 5369,
+      "used": 5370,
       "remaining": 0,
-      "over": 869,
-      "overFee": 57.93,
+      "over": 870,
+      "overFee": 58.0,
       "status": "over"
     },
     {
@@ -195,8 +195,8 @@
       "projects": [
         "我们做得真队-李欣蓉"
       ],
-      "used": 4165,
-      "remaining": 335,
+      "used": 4295,
+      "remaining": 205,
       "over": 0,
       "overFee": 0,
       "status": "warn"
@@ -273,8 +273,8 @@
       "projects": [
         "有请下一队-李佳洁"
       ],
-      "used": 2962,
-      "remaining": 1538,
+      "used": 3120,
+      "remaining": 1380,
       "over": 0,
       "overFee": 0,
       "status": "normal"
@@ -299,8 +299,8 @@
       "projects": [
         "树-劳业通"
       ],
-      "used": 2122,
-      "remaining": 2378,
+      "used": 2158,
+      "remaining": 2342,
       "over": 0,
       "overFee": 0,
       "status": "normal"
