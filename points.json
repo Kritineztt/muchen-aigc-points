@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28 15:36",
+  "updatedAt": "2026-12-28 15:41",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 26,
   "activeTeams": 25,
-  "totalUsed": 111910,
+  "totalUsed": 112515,
   "teams": [
     {
       "team": "QwC",
@@ -254,6 +254,19 @@
       "status": "warn"
     },
     {
+      "team": "云云队",
+      "leader": "刘桂园",
+      "display": "云云队（刘桂园）",
+      "projects": [
+        "云云队-刘桂园"
+      ],
+      "used": 3656,
+      "remaining": 844,
+      "over": 0,
+      "overFee": 0,
+      "status": "warn"
+    },
+    {
       "team": "重庆五星上将",
       "leader": "肖家兴、向洪佳",
       "display": "重庆五星上将（肖家兴、向洪佳）",
@@ -267,27 +280,14 @@
       "status": "warn"
     },
     {
-      "team": "云云队",
-      "leader": "刘桂园",
-      "display": "云云队（刘桂园）",
-      "projects": [
-        "云云队-刘桂园"
-      ],
-      "used": 3123,
-      "remaining": 1377,
-      "over": 0,
-      "overFee": 0,
-      "status": "normal"
-    },
-    {
       "team": "树",
       "leader": "劳业通",
       "display": "树（劳业通）",
       "projects": [
         "树-劳业通"
       ],
-      "used": 2782,
-      "remaining": 1718,
+      "used": 2854,
+      "remaining": 1646,
       "over": 0,
       "overFee": 0,
       "status": "normal"
