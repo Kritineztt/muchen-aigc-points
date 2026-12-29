@@ -1,11 +1,37 @@
 {
-  "updatedAt": "2026-12-29 10:37",
+  "updatedAt": "2026-12-29 10:40",
   "quota": 4500,
   "warnThreshold": 3500,
   "totalTeams": 27,
-  "activeTeams": 26,
-  "totalUsed": 121972,
+  "activeTeams": 27,
+  "totalUsed": 128800,
   "teams": [
+    {
+      "team": "无界·UNBOUND",
+      "leader": "张衔等",
+      "display": "无界·UNBOUND（张衔等）",
+      "projects": [
+        "无界·UNBOUND-张衔"
+      ],
+      "used": 10037,
+      "remaining": 0,
+      "over": 5537,
+      "overFee": 369.13,
+      "status": "over"
+    },
+    {
+      "team": "啊啊啊487太绅士了",
+      "leader": "翟浩余",
+      "display": "啊啊啊487太绅士了（翟浩余）",
+      "projects": [
+        "啊啊啊487太绅士了-翟浩余"
+      ],
+      "used": 9325,
+      "remaining": 0,
+      "over": 4825,
+      "overFee": 321.67,
+      "status": "over"
+    },
     {
       "team": "QwC",
       "leader": "柴文桥",
@@ -17,19 +43,6 @@
       "remaining": 0,
       "over": 3740,
       "overFee": 249.33,
-      "status": "over"
-    },
-    {
-      "team": "无界·UNBOUND",
-      "leader": "张衔等",
-      "display": "无界·UNBOUND（张衔等）",
-      "projects": [
-        "无界·UNBOUND-张衔"
-      ],
-      "used": 7423,
-      "remaining": 0,
-      "over": 2923,
-      "overFee": 194.87,
       "status": "over"
     },
     {
@@ -95,19 +108,6 @@
       "remaining": 0,
       "over": 1442,
       "overFee": 96.13,
-      "status": "over"
-    },
-    {
-      "team": "啊啊啊487太绅士了",
-      "leader": "翟浩余",
-      "display": "啊啊啊487太绅士了（翟浩余）",
-      "projects": [
-        "啊啊啊487太绅士了-翟浩余"
-      ],
-      "used": 5299,
-      "remaining": 0,
-      "over": 799,
-      "overFee": 53.27,
       "status": "over"
     },
     {
@@ -319,6 +319,19 @@
       "status": "normal"
     },
     {
+      "team": "春日部防卫队",
+      "leader": "周小洁",
+      "display": "春日部防卫队（周小洁）",
+      "projects": [
+        "春日部防卫队-周小洁"
+      ],
+      "used": 188,
+      "remaining": 4312,
+      "over": 0,
+      "overFee": 0,
+      "status": "normal"
+    },
+    {
       "team": "章鱼对对队",
       "leader": "张钰婕",
       "display": "章鱼对对队（张钰婕）",
@@ -343,19 +356,6 @@
       "over": 0,
       "overFee": 0,
       "status": "normal"
-    },
-    {
-      "team": "春日部防卫队",
-      "leader": "周小洁",
-      "display": "春日部防卫队（周小洁）",
-      "projects": [
-        "春日部防卫队-周小洁"
-      ],
-      "used": 0,
-      "remaining": 4500,
-      "over": 0,
-      "overFee": 0,
-      "status": "idle"
     }
   ],
   "unmatched": []
